@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-27T19:03:23",
- "horizon": "2027-03-27",
+ "generated": "2026-11-28T17:37:36",
+ "horizon": "2027-03-28",
  "sources": [
   {
    "key": "nylag",
@@ -300,228 +300,32 @@
   }
  ],
  "featured": [
-  "friends-of-washington-market-park-2026-12-05-0136",
-  "lesec-2026-11-27-0000",
-  "cityparks-2026-11-27-0002",
-  "sichildrens-2026-11-27-0003",
-  "cmom-2026-11-27-0004",
-  "prospect-2026-11-28-0011",
-  "jbrpc-2026-11-28-0016",
-  "randalls-2026-11-29-0028",
-  "essexmarket-2026-11-29-0029",
-  "qbg-2026-11-30-0040",
-  "nami-2026-12-01-0050",
-  "brooklyncb6-2026-12-02-0077",
-  "foodbank-2026-12-02-0078",
-  "flatironnomad-2026-12-03-0081",
-  "noblemaritime-2026-12-03-0090",
-  "forestparktrust-2026-12-04-0101",
-  "simuseum-2026-12-05-0130",
-  "betances-2026-12-05-0139",
-  "wyckoff-2026-12-05-0144",
-  "brooklynbp-2026-12-06-0150",
-  "rockefeller-center-2026-12-02-0080",
-  "chasi-2026-12-03-0085",
-  "moca-2026-12-03-0098",
-  "historic-richmond-town-2026-12-04-0112"
+  "friends-of-washington-market-park-2026-12-05-0125",
+  "lesec-2026-11-28-0000",
+  "prospect-2026-11-28-0002",
+  "cityparks-2026-11-28-0004",
+  "sichildrens-2026-11-28-0005",
+  "cmom-2026-11-28-0006",
+  "randalls-2026-11-29-0015",
+  "essexmarket-2026-11-29-0016",
+  "jbrpc-2026-11-29-0021",
+  "qbg-2026-11-30-0027",
+  "brooklyncb6-2026-11-30-0030",
+  "queenscb3-2026-11-30-0031",
+  "nami-2026-12-01-0038",
+  "foodbank-2026-12-02-0066",
+  "flatironnomad-2026-12-03-0069",
+  "noblemaritime-2026-12-03-0078",
+  "forestparktrust-2026-12-04-0089",
+  "simuseum-2026-12-05-0119",
+  "betances-2026-12-05-0128",
+  "wyckoff-2026-12-05-0134",
+  "rockefeller-center-2026-12-02-0068",
+  "chasi-2026-12-03-0073",
+  "moca-2026-12-03-0086",
+  "historic-richmond-town-2026-12-04-0100"
  ],
  "events": [
-  {
-   "title": "Food scrap drop-off: Mathews-Palmer Park",
-   "start": "2026-11-27T07:00:00",
-   "end": "2026-11-27T18:00:00",
-   "all_day": false,
-   "venue": "Mathews–Palmer Park",
-   "borough": "Manhattan",
-   "address": "445 W 45th St",
-   "description": "Thank you for participating in the Hell’s Kitchen Commons Food Scrap Drop-Off. Hell’s Kitchen Commons accepts food scraps at Mathews Palmer Park (45th between 9th/10th Ave) during the park’s open hours. This is a community-managed compost drop-off site.…",
-   "url": "https://www.lesecologycenter.org/calendar/mathews-palmer-park/2026-11-27/",
-   "image": "https://www.lesecologycenter.org/wp-content/uploads/tribe_events/mathews-palmer-park/Compost-Site-Featured-Image.jpg",
-   "fit": null,
-   "kind": "Compost Drop-Off",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "source": "Lower East Side Ecology Center",
-   "source_key": "lesec",
-   "source_url": "https://www.lesecologycenter.org/",
-   "need": "other",
-   "id": "lesec-2026-11-27-0000",
-   "verified": true,
-   "photo": "assets/events/aa754843c3c6d9bc.webp",
-   "photo_w": 640,
-   "photo_h": 480
-  },
-  {
-   "title": "Food scrap drop-off: Union Square",
-   "start": "2026-11-27T08:00:00",
-   "end": "2026-11-27T17:00:00",
-   "all_day": false,
-   "venue": "Union Square Greenmarket",
-   "borough": "Manhattan",
-   "address": "Union Square",
-   "description": "Bring your compost to our original community compost drop-off location, operating since 1994. Located at the eastern edge of the Union Square Greenmarket–look for the grey barrels or ask a GrowNYC representative for the compost drop-off. For more information…",
-   "url": "https://www.lesecologycenter.org/calendar/union-square-compost-drop-off-2020/2026-11-27/",
-   "image": "https://www.lesecologycenter.org/wp-content/uploads/tribe_events/mathews-palmer-park/Compost-Site-Featured-Image.jpg",
-   "fit": null,
-   "kind": "Compost Drop-Off Union Square",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "source": "Lower East Side Ecology Center",
-   "source_key": "lesec",
-   "source_url": "https://www.lesecologycenter.org/",
-   "need": "other",
-   "id": "lesec-2026-11-27-0001",
-   "verified": true
-  },
-  {
-   "title": "It’s My Park at Harlem Art Park",
-   "start": "2026-11-27T12:00:00",
-   "end": "2026-11-27T14:30:00",
-   "all_day": false,
-   "venue": "Manhattan",
-   "borough": "Manhattan",
-   "address": "",
-   "description": "This It’s My Park season, volunteer with Friends of Art Park Alliance (FAPA) to rake leaves and clean up the paved areas at Harlem Art Park. We look forward to cleaning up the park with you! Volunteers should meet at the park entrance. For more information…",
-   "url": "https://cityparksfoundation.org/events/its-my-park-at-harlem-art-park-4/",
-   "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_rt_1-2-1-4-1-2-1-1-1-1-1-2-1-1-2-1-1-1-1-8-4-1-1-1-5-1-2-3-1-2-1-2-1-3-1-1-1-3-1-1-3-1.jpg",
-   "fit": null,
-   "kind": "Volunteer: It's My Park",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "listed": true,
-   "source": "City Parks Foundation",
-   "source_key": "cityparks",
-   "source_url": "https://cityparksfoundation.org/",
-   "need": "other",
-   "id": "cityparks-2026-11-27-0002",
-   "verified": true,
-   "photo": "assets/events/ab94cd2a05875554.webp",
-   "photo_w": 640,
-   "photo_h": 451
-  },
-  {
-   "title": "Walk-In! Workshop: Fall Foodscapes",
-   "start": "2026-11-27T13:00:00",
-   "end": "2026-11-27T16:00:00",
-   "all_day": false,
-   "venue": "Staten Island Children’s Museum",
-   "borough": "Staten Island",
-   "address": "1000 Richmond Terrace, Building M",
-   "description": "[vc_row][vc_column width=”2/3″][vc_column_text] Create a colorful plate of your favorite fall foods! In this hands-on art activity, children will use cardboard, paper, scissors, and glue to design their own fall foodscape. From pumpkins and apples to pies and…",
-   "url": "https://sichildrensmuseum.org/event/walk-in-workshop-fall-foodscapes/2026-11-27/",
-   "image": "https://sichildrensmuseum.org/wp-content/uploads/2026/10/fall-foodscapes-rhombus.png",
-   "fit": null,
-   "kind": "art Art-Making Event for Kids Family Friendly",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "source": "Staten Island Children's Museum",
-   "source_key": "sichildrens",
-   "source_url": "https://sichildrensmuseum.org/",
-   "need": "family",
-   "id": "sichildrens-2026-11-27-0003",
-   "verified": true,
-   "photo": "assets/events/b5bc6573fbdd12e3.webp",
-   "photo_w": 640,
-   "photo_h": 643
-  },
-  {
-   "title": "Thankful Pie Patch Placemats",
-   "start": "2026-11-27T14:00:00",
-   "end": "2026-11-27T16:15:00",
-   "all_day": false,
-   "venue": "Makerspace",
-   "borough": "",
-   "address": "",
-   "description": "Create playful pretend pie placemats from felt, burlap, yarn, pom-poms, and soft materials while exploring favorite foods, family recipes, and holiday traditions.",
-   "url": "https://cmom.org/event/thankful-pie-patch-placemats/2026-11-27/",
-   "image": "https://cmom.org/wp-content/uploads/2026/09/1124-to-1129-Whats-On-Weekly-Programs.png",
-   "fit": null,
-   "kind": "Drop-in Programs",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "source": "Children's Museum of Manhattan",
-   "source_key": "cmom",
-   "source_url": "https://cmom.org/",
-   "need": "family",
-   "id": "cmom-2026-11-27-0004",
-   "verified": true,
-   "photo": "assets/events/82c7a8bb6bea4a37.webp",
-   "photo_w": 640,
-   "photo_h": 503
-  },
-  {
-   "title": "The People We Are Thankful For",
-   "start": "2026-11-27T14:45:00",
-   "end": "2026-11-27T15:45:00",
-   "all_day": false,
-   "venue": "PlayWorks",
-   "borough": "",
-   "address": "",
-   "description": "Draw details on small paper people cutouts. Use a pipe cleaner to string the people together and make a banner that represents the people you are thankful for.",
-   "url": "https://cmom.org/event/the-people-we-are-thankful-for/2026-11-27/2/",
-   "image": "https://cmom.org/wp-content/uploads/2026/09/1124-to-1129-Whats-On-Weekly-Programs-1.png",
-   "fit": null,
-   "kind": "Drop-in Programs",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "source": "Children's Museum of Manhattan",
-   "source_key": "cmom",
-   "source_url": "https://cmom.org/",
-   "need": "family",
-   "id": "cmom-2026-11-27-0005",
-   "verified": true
-  },
-  {
-   "title": "Movie Night",
-   "start": "2026-11-27T18:00:00",
-   "end": "2026-11-27T20:00:00",
-   "all_day": false,
-   "venue": "Next Step Resource & Recovery Center",
-   "borough": "Staten Island",
-   "address": "56 Bay Street, 1st Floor",
-   "description": "",
-   "url": "https://chasiny.org/event/movie-night/2026-11-27/",
-   "image": null,
-   "fit": null,
-   "kind": "Support Groups",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "source": "Community Health Action of Staten Island",
-   "source_key": "chasi",
-   "source_url": "https://chasiny.org/",
-   "need": "other",
-   "id": "chasi-2026-11-27-0006"
-  },
-  {
-   "title": "The Jazz Gallery: Joe Martin Quartet",
-   "start": "2026-11-27T19:00:00",
-   "end": "2026-11-28T22:00:00",
-   "all_day": false,
-   "venue": "",
-   "borough": "",
-   "address": "",
-   "description": "Joe Martin -bass Gilad Hekselman -guitar Glenn Zaleski -piano JK Kim -drums Highly regarded bassist Joe Martin brings an all star quartet performing his original music for two nights at The Jazz Gallery! Joe Martin is one of the most in-demand jazz bassists…",
-   "url": "https://www.flatironnomad.nyc/event/the-jazz-gallery-joe-martin-quartet-61086/",
-   "image": null,
-   "fit": null,
-   "kind": "Culture Entertainment",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "listed": true,
-   "source": "Flatiron NoMad Partnership",
-   "source_key": "flatironnomad",
-   "source_url": "https://www.flatironnomad.nyc/",
-   "need": "other",
-   "id": "flatironnomad-2026-11-27-0007"
-  },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
    "start": "2026-11-28T07:00:00",
@@ -542,28 +346,11 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-28-0008",
-   "verified": true
-  },
-  {
-   "title": "Line Dance Fitness",
-   "start": "2026-11-28T07:00:00",
-   "end": "2026-11-28T09:00:00",
-   "all_day": false,
-   "venue": "Golden Age Classroom B (in Brownsville Playground)",
-   "borough": "Brooklyn",
-   "address": "Brownsville Playground",
-   "description": "Line up and get ready to move in this line dance fitness class! You’ll have a blast with these low-moderate impact dance moves choreographed to your favorite songs.",
-   "url": "https://www.nycgovparks.org/events/2026/11/28/line-dance-fitness1",
-   "image": null,
-   "kind": "Dance , Fitness , Shape Up NYC , Recreation Center…",
-   "format": "In person",
-   "free": false,
-   "source": "NYC Parks",
-   "source_key": "parks",
-   "source_url": "https://www.nycgovparks.org/events",
-   "need": "other",
-   "id": "parks-2026-11-28-0009"
+   "id": "lesec-2026-11-28-0000",
+   "verified": true,
+   "photo": "assets/events/aa754843c3c6d9bc.webp",
+   "photo_w": 640,
+   "photo_h": 480
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -585,7 +372,8 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-28-0010"
+   "id": "lesec-2026-11-28-0001",
+   "verified": true
   },
   {
    "title": "Greenmarket at Grand Army Plaza",
@@ -608,153 +396,11 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-11-28-0011",
+   "id": "prospect-2026-11-28-0002",
    "verified": true,
    "photo": "assets/events/4ed6621627cabfab.webp",
    "photo_w": 640,
    "photo_h": 431
-  },
-  {
-   "title": "It’s My Park at Westerleigh Park",
-   "start": "2026-11-28T09:00:00",
-   "end": "2026-11-28T12:00:00",
-   "all_day": false,
-   "venue": "Staten Island",
-   "borough": "Staten Island",
-   "address": "",
-   "description": "This It’s My Park season, volunteer with Westerleigh Parks Coalition to beautify Westerleigh Park. We look forward to cleaning up the park with you! Volunteers should meet at the bandstand for parl clean up. For more information, please email…",
-   "url": "https://cityparksfoundation.org/events/its-my-park-at-westerleigh-park-41/",
-   "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_1-2-1-1-2-2-2-1-1-3-4-3-2-3-5-1-1-3-2-1-1-1-16-2-3-1-2-1-10-1-3-1-2-1-2-1-4-1-1-6-2-5-3-1-1-1-4-1-3.jpg",
-   "fit": null,
-   "kind": "Volunteer: It's My Park",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "listed": true,
-   "source": "City Parks Foundation",
-   "source_key": "cityparks",
-   "source_url": "https://cityparksfoundation.org/",
-   "need": "other",
-   "id": "cityparks-2026-11-28-0012",
-   "verified": true
-  },
-  {
-   "title": "Introduction to Birdwatching Outings",
-   "start": "2026-11-28T10:00:00",
-   "end": "2026-11-28T12:00:00",
-   "all_day": false,
-   "venue": "",
-   "borough": "Brooklyn",
-   "address": "",
-   "description": "Whether you’re new to birding or looking to build your skills, this introductory outing is a great way to explore Prospect Park and learn about the birds that visit throughout the year. Join a member of the Brooklyn Bird Club to learn birding basics and…",
-   "url": "https://www.prospectpark.org/event/introduction-to-birdwatching-outings-3-2/2026-11-28/",
-   "image": "https://www.prospectpark.org/wp-content/uploads/2025/08/RS21286_DSC_9940-scaled.jpg",
-   "fit": null,
-   "kind": "Audubon Center Birdwatching Free Nature Programs",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "listed": true,
-   "source": "Prospect Park Alliance",
-   "source_key": "prospect",
-   "source_url": "https://www.prospectpark.org/",
-   "need": "other",
-   "id": "prospect-2026-11-28-0013",
-   "verified": true
-  },
-  {
-   "title": "It’s My Park at Brookville Park",
-   "start": "2026-11-28T10:00:00",
-   "end": "2026-11-28T12:00:00",
-   "all_day": false,
-   "venue": "Queens",
-   "borough": "Queens",
-   "address": "",
-   "description": "We will be planting of daffodil bulbs, painting park benches, the little free library and participating in a leaf clean up. meet at the Brookville Park Playground Volunteers should meet at the playground area. For more information, please email…",
-   "url": "https://cityparksfoundation.org/events/its-my-park-at-brookville-park-4/",
-   "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_4-4-1-3-1-2-1-2-2-2-2-1-3-1-1-3-1-1-1-1-8-1-4-1-1-1-10-1-2-1-1-3-2-2-1-5-1-1-2-6-4-4-1.jpg",
-   "fit": null,
-   "kind": "Volunteer: It's My Park",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "listed": true,
-   "source": "City Parks Foundation",
-   "source_key": "cityparks",
-   "source_url": "https://cityparksfoundation.org/",
-   "need": "other",
-   "id": "cityparks-2026-11-28-0014",
-   "verified": true
-  },
-  {
-   "title": "It’s My Park at Leif Ericson Park",
-   "start": "2026-11-28T10:00:00",
-   "end": "2026-11-28T12:00:00",
-   "all_day": false,
-   "venue": "Brooklyn",
-   "borough": "Brooklyn",
-   "address": "",
-   "description": "This It’s My Park season, volunteer with Parent-Child Relationship Association to beautify Leif Ericson Park. We look forward to cleaning up the park with you! Volunteers should meet at Leif Ericson Park and Square (9th Avenue and 67th Street) or set your GPS…",
-   "url": "https://cityparksfoundation.org/events/its-my-park-at-leif-ericson-park-80/",
-   "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_4-4-1-3-1-2-1-2-2-2-2-1-3-1-1-3-1-1-1-1-8-1-4-1-1-1-10-1-2-1-1-3-2-2-1-5-1-1-2-6-4-4-1.jpg",
-   "fit": null,
-   "kind": "Volunteer: It's My Park",
-   "format": "In person",
-   "free": true,
-   "alt_url": null,
-   "listed": true,
-   "source": "City Parks Foundation",
-   "source_key": "cityparks",
-   "source_url": "https://cityparksfoundation.org/",
-   "need": "other",
-   "id": "cityparks-2026-11-28-0015"
-  },
-  {
-   "title": "Hidden Gems of Queens: Springfield Park",
-   "start": "2026-11-28T11:00:00",
-   "end": "2026-11-28T12:30:00",
-   "all_day": false,
-   "venue": "Springfield Blvd and 146th Avenue Entrance",
-   "borough": "Queens",
-   "address": "134-21 Springfield Lane",
-   "description": "Explore the intersection of history and nature on a guided walk through Springfield Park. Learn about the people, events, and ecological features that have made Springfield Pond an important part of the local landscape. Learn More",
-   "url": "https://www.jbrpc.org/events/2026/11/28/4qwzc6mgoci58gtid87mr4olyw3t2z",
-   "image": "https://images.squarespace-cdn.com/content/v1/5398acafe4b03ea7cc92ff58/1793719564707-RL1WGI0XQCDBXLQ4ON2G/unnamed.webp?format=1500w",
-   "kind": "Jamaica Bay-Rockaway Parks Conservancy",
-   "format": "In person",
-   "free": false,
-   "source": "Jamaica Bay-Rockaway Parks Conservancy",
-   "source_key": "jbrpc",
-   "source_url": "https://www.jbrpc.org/",
-   "need": "other",
-   "id": "jbrpc-2026-11-28-0016",
-   "verified": true,
-   "photo": "assets/events/42dd119f497c6aa7.webp",
-   "photo_w": 640,
-   "photo_h": 427
-  },
-  {
-   "title": "Music and Marks Performance and Artmaking: Juilliard Performers",
-   "start": "2026-11-28T11:00:00",
-   "end": "2026-11-28T11:30:00",
-   "all_day": false,
-   "venue": "Inside Art",
-   "borough": "",
-   "address": "",
-   "description": "Join Hire Juilliard Performers for an exciting performance with soulful jazz vocalist Julia Smulson and guitar accompaniment by Aaron Matson! Make your own marks and artworks along with the changing tempos of the music and reflect on all you’re grateful for!",
-   "url": "https://cmom.org/event/music-and-marks-performance-and-artmaking-juilliard-performers/2026-11-28/1/",
-   "image": "https://cmom.org/wp-content/uploads/2026/11/1124-to-1129-Whats-On-Weekly-Programs-3.png",
-   "fit": null,
-   "kind": "Drop-in Programs",
-   "format": "In person",
-   "free": false,
-   "alt_url": null,
-   "source": "Children's Museum of Manhattan",
-   "source_key": "cmom",
-   "source_url": "https://cmom.org/",
-   "need": "family",
-   "id": "cmom-2026-11-28-0017",
-   "verified": true
   },
   {
    "title": "Public Tours",
@@ -776,30 +422,35 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2026-11-28-0018",
+   "id": "wyckoff-2026-11-28-0003",
    "verified": true
   },
   {
-   "title": "The People We Are Thankful For",
-   "start": "2026-11-28T11:15:00",
-   "end": "2026-11-28T12:15:00",
+   "title": "It’s My Park at Adam Clayton Powell Jr. Malls",
+   "start": "2026-11-28T12:00:00",
+   "end": "2026-11-28T14:00:00",
    "all_day": false,
-   "venue": "PlayWorks",
-   "borough": "",
+   "venue": "Manhattan",
+   "borough": "Manhattan",
    "address": "",
-   "description": "Draw details on small paper people cutouts. Use a pipe cleaner to string the people together and make a banner that represents the people you are thankful for.",
-   "url": "https://cmom.org/event/the-people-we-are-thankful-for/2026-11-28/1/",
-   "image": "https://cmom.org/wp-content/uploads/2026/09/1124-to-1129-Whats-On-Weekly-Programs-1.png",
+   "description": "This It’s My Park season, volunteer with West 137th Street Block Association for Adam Clayton Powell Jr. Boulevard to rake up leaves and remove litter along Adam Clayton Powell Jr. Malls. We look forward to cleaning up the park with you! Volunteers should…",
+   "url": "https://cityparksfoundation.org/events/its-my-park-at-adam-clayton-powell-jr-malls-12/",
+   "image": "https://cityparksfoundation.org/wp-content/uploads/2025/03/IMP_widget_2023_lft_5-2-1-1-2-1-2-1-1-1-1-1-1-1-2-1-1-1-1-8-4-1-1-1-7-1-2-1-1-3-1-1-1-2-1-1-1-1-1-2-1-5-2-4-1.jpg",
    "fit": null,
-   "kind": "Drop-in Programs",
+   "kind": "Volunteer: It's My Park",
    "format": "In person",
-   "free": false,
+   "free": true,
    "alt_url": null,
-   "source": "Children's Museum of Manhattan",
-   "source_key": "cmom",
-   "source_url": "https://cmom.org/",
-   "need": "family",
-   "id": "cmom-2026-11-28-0019"
+   "listed": true,
+   "source": "City Parks Foundation",
+   "source_key": "cityparks",
+   "source_url": "https://cityparksfoundation.org/",
+   "need": "other",
+   "id": "cityparks-2026-11-28-0004",
+   "verified": true,
+   "photo": "assets/events/7438331730801b39.webp",
+   "photo_w": 640,
+   "photo_h": 451
   },
   {
    "title": "Weekend Walk-In! Workshop: Fall Foodscapes",
@@ -821,7 +472,59 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-11-28-0020",
+   "id": "sichildrens-2026-11-28-0005",
+   "verified": true,
+   "photo": "assets/events/b5bc6573fbdd12e3.webp",
+   "photo_w": 640,
+   "photo_h": 643
+  },
+  {
+   "title": "Thankful Pie Patch Placemats",
+   "start": "2026-11-28T14:00:00",
+   "end": "2026-11-28T16:15:00",
+   "all_day": false,
+   "venue": "Makerspace",
+   "borough": "",
+   "address": "",
+   "description": "Create playful pretend pie placemats from felt, burlap, yarn, pom-poms, and soft materials while exploring favorite foods, family recipes, and holiday traditions.",
+   "url": "https://cmom.org/event/thankful-pie-patch-placemats/2026-11-28/",
+   "image": "https://cmom.org/wp-content/uploads/2026/09/1124-to-1129-Whats-On-Weekly-Programs.png",
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-11-28-0006",
+   "verified": true,
+   "photo": "assets/events/82c7a8bb6bea4a37.webp",
+   "photo_w": 640,
+   "photo_h": 503
+  },
+  {
+   "title": "The People We Are Thankful For",
+   "start": "2026-11-28T14:45:00",
+   "end": "2026-11-28T15:45:00",
+   "all_day": false,
+   "venue": "PlayWorks",
+   "borough": "",
+   "address": "",
+   "description": "Draw details on small paper people cutouts. Use a pipe cleaner to string the people together and make a banner that represents the people you are thankful for.",
+   "url": "https://cmom.org/event/the-people-we-are-thankful-for/2026-11-28/2/",
+   "image": "https://cmom.org/wp-content/uploads/2026/09/1124-to-1129-Whats-On-Weekly-Programs-1.png",
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-11-28-0007",
    "verified": true
   },
   {
@@ -844,7 +547,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-11-28-0021",
+   "id": "sichildrens-2026-11-28-0008",
    "verified": true
   },
   {
@@ -868,7 +571,7 @@
    "source_key": "parkslope5th",
    "source_url": "https://www.parkslopefifthavenuebid.com/",
    "need": "other",
-   "id": "parkslope5th-2026-11-28-0022"
+   "id": "parkslope5th-2026-11-28-0009"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -890,7 +593,8 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-29-0023"
+   "id": "lesec-2026-11-29-0010",
+   "verified": true
   },
   {
    "title": "Food scrap drop-off: Tompkins Square Greenmarket",
@@ -912,7 +616,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-29-0024"
+   "id": "lesec-2026-11-29-0011"
   },
   {
    "title": "Sunday Greenmarket at Bartel-Pritchard Square",
@@ -935,7 +639,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-11-29-0025"
+   "id": "prospect-2026-11-29-0012"
   },
   {
    "title": "It’s My Park at McKinley Park",
@@ -958,7 +662,8 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-11-29-0026"
+   "id": "cityparks-2026-11-29-0013",
+   "verified": true
   },
   {
    "title": "It’s My Park at Sunset Park",
@@ -981,7 +686,8 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-11-29-0027"
+   "id": "cityparks-2026-11-29-0014",
+   "verified": true
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -1003,7 +709,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-11-29-0028",
+   "id": "randalls-2026-11-29-0015",
    "verified": true,
    "photo": "assets/events/8a692450b077167c.webp",
    "photo_w": 640,
@@ -1028,7 +734,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2026-11-29-0029",
+   "id": "essexmarket-2026-11-29-0016",
    "verified": true,
    "photo": "assets/events/ba0e200ab594de02.webp",
    "photo_w": 640,
@@ -1054,7 +760,8 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-11-29-0030"
+   "id": "cmom-2026-11-29-0017",
+   "verified": true
   },
   {
    "title": "The People We Are Thankful For",
@@ -1076,7 +783,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-11-29-0031"
+   "id": "cmom-2026-11-29-0018"
   },
   {
    "title": "Weekend Walk-In! Workshop: Fall Foodscapes",
@@ -1098,7 +805,8 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-11-29-0032"
+   "id": "sichildrens-2026-11-29-0019",
+   "verified": true
   },
   {
    "title": "Discover Hike: Marine Mammals",
@@ -1118,7 +826,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-11-29-0033",
+   "id": "jbrpc-2026-11-29-0020",
    "verified": true
   },
   {
@@ -1139,8 +847,11 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-11-29-0034",
-   "verified": true
+   "id": "jbrpc-2026-11-29-0021",
+   "verified": true,
+   "photo": "assets/events/7e180bca167f6587.webp",
+   "photo_w": 640,
+   "photo_h": 800
   },
   {
    "title": "Silly Billy",
@@ -1162,7 +873,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-11-29-0035"
+   "id": "sichildrens-2026-11-29-0022"
   },
   {
    "title": "Museum Closed",
@@ -1184,7 +895,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-11-30-0036"
+   "id": "cmom-2026-11-30-0023"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -1206,7 +917,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-30-0037"
+   "id": "lesec-2026-11-30-0024"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -1228,7 +939,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-30-0038"
+   "id": "lesec-2026-11-30-0025"
   },
   {
    "title": "Food scrap drop-off: Grand and Clinton",
@@ -1250,7 +961,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-11-30-0039"
+   "id": "lesec-2026-11-30-0026"
   },
   {
    "title": "Compost Build Community Volunteer Days",
@@ -1272,7 +983,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-11-30-0040",
+   "id": "qbg-2026-11-30-0027",
    "verified": true,
    "photo": "assets/events/8b26e8a2edb00c1f.webp",
    "photo_w": 640,
@@ -1299,7 +1010,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-11-30-0041",
+   "id": "prospect-2026-11-30-0028",
    "verified": true
   },
   {
@@ -1323,7 +1034,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-11-30-0042",
+   "id": "riverside-2026-11-30-0029",
    "verified": true
   },
   {
@@ -1334,7 +1045,7 @@
    "venue": "250 Baltic Street- Cobble Hill Community Room/ Carroll Gardens Pop-Up Library",
    "borough": "Brooklyn",
    "address": "250 Baltic Street",
-   "description": "250 Baltic Street. Agenda TBD.",
+   "description": "250 Baltic Street. Agenda: Liquor License Applications 661 Sackett Street (between 4th Avenue and 5th Avenue) – Dice Bar LLC, application to the NYS Liquor Authority for a new on-premises liquor license. Read the application | Map Questions and comments…",
    "url": "https://brooklyncb6.cityofnewyork.us/event/cb6-committee-meeting-business-affairs-and-licenses-7/",
    "image": "https://bkcb6.app/press/banners/cb6-business-affairs-licenses-2026-11-30.png",
    "fit": "contain",
@@ -1346,8 +1057,37 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-11-30-0043",
-   "verified": true
+   "id": "brooklyncb6-2026-11-30-0030",
+   "verified": true,
+   "photo": "assets/events/e137d59b64ad4dd2.webp",
+   "photo_w": 640,
+   "photo_h": 214
+  },
+  {
+   "title": "Youth & Education Committee Meeting",
+   "start": "2026-11-30T18:30:00",
+   "end": "2026-11-30T20:00:00",
+   "all_day": false,
+   "venue": "Virtual",
+   "borough": "",
+   "address": "",
+   "description": "Meeting of the Youth & Education Committee Youth & Education Committee Meeting Agenda – November 30, 2026",
+   "url": "https://queenscb3.cityofnewyork.us/event/youth-education-committee-meeting-2/",
+   "image": "https://queenscb3.cityofnewyork.us/wp-content/uploads/2020/08/cropped-CB3LOGO_2.png",
+   "fit": null,
+   "kind": "Committee Meeting",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "Queens Community Board 3",
+   "source_key": "queenscb3",
+   "source_url": "https://queenscb3.cityofnewyork.us/",
+   "need": "civic",
+   "id": "queenscb3-2026-11-30-0031",
+   "verified": true,
+   "photo": "assets/events/e54b58994353c8cf.webp",
+   "photo_w": 640,
+   "photo_h": 640
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -1369,7 +1109,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-01-0044"
+   "id": "lesec-2026-12-01-0032"
   },
   {
    "title": "Bodyweight Blast in the Field House",
@@ -1392,7 +1132,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-01-0045",
+   "id": "riverside-2026-12-01-0033",
    "verified": true
   },
   {
@@ -1415,7 +1155,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-01-0046",
+   "id": "qbg-2026-12-01-0034",
    "verified": true
   },
   {
@@ -1438,7 +1178,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-01-0047"
+   "id": "cmom-2026-12-01-0035"
   },
   {
    "title": "Winter Wooden Cottage Scenes",
@@ -1460,7 +1200,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-01-0048"
+   "id": "cmom-2026-12-01-0036"
   },
   {
    "title": "Mobile Pantry 12/01/2026",
@@ -1482,7 +1222,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-01-0049"
+   "id": "foodbank-2026-12-01-0037"
   },
   {
    "title": "Family & Friends (In-Person)",
@@ -1504,7 +1244,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-01-0050",
+   "id": "nami-2026-12-01-0038",
    "verified": true,
    "photo": "assets/events/d1d63f136427cb20.webp",
    "photo_w": 640,
@@ -1530,7 +1270,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-01-0051",
+   "id": "nami-2026-12-01-0039",
    "verified": true
   },
   {
@@ -1553,7 +1293,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-01-0052",
+   "id": "nami-2026-12-01-0040",
    "verified": true
   },
   {
@@ -1576,7 +1316,7 @@
    "source_key": "cb14brooklyn",
    "source_url": "https://cb14brooklyn.com/",
    "need": "civic",
-   "id": "cb14brooklyn-2026-12-01-0053",
+   "id": "cb14brooklyn-2026-12-01-0041",
    "verified": true
   },
   {
@@ -1598,7 +1338,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2026-12-01-0054",
+   "id": "essexmarket-2026-12-01-0042",
    "verified": true
   },
   {
@@ -1621,7 +1361,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-02-0055"
+   "id": "lesec-2026-12-02-0043"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -1643,7 +1383,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-02-0056"
+   "id": "lesec-2026-12-02-0044"
   },
   {
    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
@@ -1666,7 +1406,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-02-0057"
+   "id": "prospect-2026-12-02-0045"
   },
   {
    "title": "Food scrap drop-off: East Broadway",
@@ -1688,7 +1428,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-02-0058"
+   "id": "lesec-2026-12-02-0046"
   },
   {
    "title": "History of Deinstitutionalization – Part 1",
@@ -1710,7 +1450,7 @@
    "source_key": "cidny",
    "source_url": "https://www.cidny.org/",
    "need": "disability",
-   "id": "cidny-2026-12-02-0059",
+   "id": "cidny-2026-12-02-0047",
    "verified": true
   },
   {
@@ -1734,7 +1474,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-02-0060",
+   "id": "riverside-2026-12-02-0048",
    "verified": true
   },
   {
@@ -1757,7 +1497,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-02-0061",
+   "id": "randalls-2026-12-02-0049",
    "verified": true
   },
   {
@@ -1780,7 +1520,7 @@
    "source_key": "simuseum",
    "source_url": "https://www.statenislandmuseum.org/",
    "need": "other",
-   "id": "simuseum-2026-12-02-0062",
+   "id": "simuseum-2026-12-02-0050",
    "verified": true
   },
   {
@@ -1804,7 +1544,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-02-0063"
+   "id": "cityparks-2026-12-02-0051"
   },
   {
    "title": "Lawn and Field Care Volunteering",
@@ -1827,7 +1567,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-02-0064"
+   "id": "prospect-2026-12-02-0052"
   },
   {
    "title": "Physio Ball",
@@ -1847,7 +1587,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-02-0065",
+   "id": "sijcc-2026-12-02-0053",
    "verified": true
   },
   {
@@ -1870,7 +1610,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-02-0066"
+   "id": "cmom-2026-12-02-0054"
   },
   {
    "title": "Mobile Pantry 12/02/2026",
@@ -1892,7 +1632,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-02-0067"
+   "id": "foodbank-2026-12-02-0055"
   },
   {
    "title": "Wanted: A New Broadway Muscial",
@@ -1912,7 +1652,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-02-0068",
+   "id": "sijcc-2026-12-02-0056",
    "verified": true
   },
   {
@@ -1936,7 +1676,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-02-0069"
+   "id": "flatironnomad-2026-12-02-0057"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -1958,7 +1698,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-02-0070"
+   "id": "sichildrens-2026-12-02-0058"
   },
   {
    "title": "Snowy City Collage",
@@ -1980,7 +1720,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-02-0071"
+   "id": "cmom-2026-12-02-0059"
   },
   {
    "title": "Sibling and Adult Child (In-Person)",
@@ -2002,7 +1742,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-02-0072"
+   "id": "nami-2026-12-02-0060"
   },
   {
    "title": "Living with Depression (Virtual)",
@@ -2024,7 +1764,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-02-0073"
+   "id": "nami-2026-12-02-0061"
   },
   {
    "title": "AAPI Family & Friends (Virtual)",
@@ -2046,7 +1786,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-02-0074"
+   "id": "nami-2026-12-02-0062"
   },
   {
    "title": "Holiday Mahjong Night",
@@ -2068,7 +1808,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-02-0075",
+   "id": "moca-2026-12-02-0063",
    "verified": true
   },
   {
@@ -2091,7 +1831,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-02-0076",
+   "id": "manhattancb1-2026-12-02-0064",
    "verified": true
   },
   {
@@ -2114,11 +1854,8 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-12-02-0077",
-   "verified": true,
-   "photo": "assets/events/087517e71da7161c.webp",
-   "photo_w": 640,
-   "photo_h": 214
+   "id": "brooklyncb6-2026-12-02-0065",
+   "verified": true
   },
   {
    "title": "Gotham Laughs 2026",
@@ -2140,7 +1877,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-02-0078",
+   "id": "foodbank-2026-12-02-0066",
    "verified": true,
    "photo": "assets/events/987b4618100fb4b2.webp",
    "photo_w": 640,
@@ -2167,7 +1904,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-02-0079"
+   "id": "flatironnomad-2026-12-02-0067"
   },
   {
    "title": "The Rockefeller Center Christmas Tree Lighting",
@@ -2189,7 +1926,7 @@
    "source_key": "rockefeller-center",
    "source_url": "https://www.rockefellercenter.com/",
    "checked": "2026-10-10",
-   "id": "rockefeller-center-2026-12-02-0080",
+   "id": "rockefeller-center-2026-12-02-0068",
    "verified": true
   },
   {
@@ -2213,7 +1950,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-03-0081",
+   "id": "flatironnomad-2026-12-03-0069",
    "verified": true,
    "photo": "assets/events/1e72aee4e67eb345.webp",
    "photo_w": 640,
@@ -2239,7 +1976,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-03-0082"
+   "id": "lesec-2026-12-03-0070"
   },
   {
    "title": "Sexual Health Mobile Medical Unit",
@@ -2262,7 +1999,8 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-03-0083"
+   "id": "prospect-2026-12-03-0071",
+   "verified": true
   },
   {
    "title": "Winter Corps",
@@ -2285,7 +2023,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-03-0084"
+   "id": "prospect-2026-12-03-0072"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -2307,7 +2045,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2026-12-03-0085",
+   "id": "chasi-2026-12-03-0073",
    "verified": true
   },
   {
@@ -2330,7 +2068,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-03-0086"
+   "id": "cmom-2026-12-03-0074"
   },
   {
    "title": "Jewett Farms + Co.: Handmade in Maine",
@@ -2353,7 +2091,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-03-0087"
+   "id": "flatironnomad-2026-12-03-0075"
   },
   {
    "title": "Mobile Pantry 12/03/2026",
@@ -2375,7 +2113,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-03-0088"
+   "id": "foodbank-2026-12-03-0076"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -2397,7 +2135,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-03-0089"
+   "id": "sichildrens-2026-12-03-0077"
   },
   {
    "title": "CloseKnit",
@@ -2417,7 +2155,7 @@
    "source_key": "noblemaritime",
    "source_url": "https://www.noblemaritime.org/",
    "need": "other",
-   "id": "noblemaritime-2026-12-03-0090",
+   "id": "noblemaritime-2026-12-03-0078",
    "verified": true,
    "photo": "assets/events/20102c994056579b.webp",
    "photo_w": 640,
@@ -2443,7 +2181,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-03-0091"
+   "id": "cmom-2026-12-03-0079"
   },
   {
    "title": "Teen Support Group 14-18 (Virtual)",
@@ -2465,7 +2203,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-03-0092"
+   "id": "nami-2026-12-03-0080"
   },
   {
    "title": "Family-to-Family Grads (Virtual)",
@@ -2487,7 +2225,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-03-0093"
+   "id": "nami-2026-12-03-0081"
   },
   {
    "title": "Jewell House Gallery Opening Reception Vol.19: “CAN YOU SEE THE SCENT?” – An Exploration of Fragrance Through Art",
@@ -2510,7 +2248,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-03-0094"
+   "id": "flatironnomad-2026-12-03-0082"
   },
   {
    "title": "LGBTQ+ (Virtual)",
@@ -2532,7 +2270,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-03-0095"
+   "id": "nami-2026-12-03-0083"
   },
   {
    "title": "World Trade Center & Battery Park City Committee",
@@ -2554,7 +2292,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-03-0096",
+   "id": "manhattancb1-2026-12-03-0084",
    "verified": true
   },
   {
@@ -2577,7 +2315,7 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-12-03-0097",
+   "id": "brooklyncb6-2026-12-03-0085",
    "verified": true
   },
   {
@@ -2600,7 +2338,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-03-0098",
+   "id": "moca-2026-12-03-0086",
    "verified": true
   },
   {
@@ -2623,7 +2361,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-04-0099"
+   "id": "lesec-2026-12-04-0087"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -2645,7 +2383,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-04-0100"
+   "id": "lesec-2026-12-04-0088"
   },
   {
    "title": "12/4 Highland Park Horticulture Helpers",
@@ -2665,7 +2403,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-04-0101",
+   "id": "forestparktrust-2026-12-04-0089",
    "verified": true,
    "photo": "assets/events/4aaa103e01a807bc.webp",
    "photo_w": 640,
@@ -2689,7 +2427,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-04-0102",
+   "id": "forestparktrust-2026-12-04-0090",
    "verified": true
   },
   {
@@ -2712,7 +2450,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-04-0103"
+   "id": "chasi-2026-12-04-0091"
   },
   {
    "title": "Parents (Virtual)",
@@ -2734,7 +2472,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-04-0104"
+   "id": "nami-2026-12-04-0092"
   },
   {
    "title": "Winter Wooden Cottage Scenes",
@@ -2756,7 +2494,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-04-0105"
+   "id": "cmom-2026-12-04-0093"
   },
   {
    "title": "Relapse Prevention",
@@ -2778,7 +2516,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-04-0106"
+   "id": "chasi-2026-12-04-0094"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -2800,7 +2538,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-04-0107"
+   "id": "chasi-2026-12-04-0095"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -2822,7 +2560,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-04-0108"
+   "id": "sichildrens-2026-12-04-0096"
   },
   {
    "title": "Wellness Chats (Virtual)",
@@ -2844,7 +2582,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-04-0109"
+   "id": "nami-2026-12-04-0097"
   },
   {
    "title": "Snowy City Collage",
@@ -2866,7 +2604,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-04-0110"
+   "id": "cmom-2026-12-04-0098"
   },
   {
    "title": "Grand Army Plaza Menorah Lighting",
@@ -2889,7 +2627,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-04-0111"
+   "id": "prospect-2026-12-04-0099"
   },
   {
    "title": "Community Tree Lighting",
@@ -2911,7 +2649,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "checked": "2026-10-10",
-   "id": "historic-richmond-town-2026-12-04-0112",
+   "id": "historic-richmond-town-2026-12-04-0100",
    "verified": true
   },
   {
@@ -2932,7 +2670,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "need": "other",
-   "id": "historic-richmond-town-2026-12-04-0113",
+   "id": "historic-richmond-town-2026-12-04-0101",
    "verified": true
   },
   {
@@ -2956,7 +2694,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-04-0114"
+   "id": "flatironnomad-2026-12-04-0102"
   },
   {
    "title": "Nobody's Coming: Or what your friends without kids worry about at night",
@@ -2976,7 +2714,7 @@
    "source_key": "clemente",
    "source_url": "https://www.theclementecenter.org/",
    "need": "other",
-   "id": "clemente-2026-12-04-0115",
+   "id": "clemente-2026-12-04-0103",
    "verified": true
   },
   {
@@ -3000,7 +2738,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-04-0116"
+   "id": "flatironnomad-2026-12-04-0104"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -3022,7 +2760,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-05-0117"
+   "id": "lesec-2026-12-05-0105"
   },
   {
    "title": "NYCRUNS Ugly Sweater 5K",
@@ -3045,7 +2783,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-05-0118"
+   "id": "prospect-2026-12-05-0106"
   },
   {
    "title": "FIDO Coffee Bark",
@@ -3068,7 +2806,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-05-0119"
+   "id": "prospect-2026-12-05-0107"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -3090,7 +2828,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-05-0120"
+   "id": "lesec-2026-12-05-0108"
   },
   {
    "title": "Greenmarket at Grand Army Plaza",
@@ -3113,7 +2851,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-05-0121"
+   "id": "prospect-2026-12-05-0109"
   },
   {
    "title": "It’s My Park at Moore Homestead Playground",
@@ -3136,7 +2874,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-05-0122"
+   "id": "cityparks-2026-12-05-0110"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -3159,7 +2897,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-05-0123"
+   "id": "cityparks-2026-12-05-0111"
   },
   {
    "title": "It’s My Park at Wolfe’s Pond Park",
@@ -3182,7 +2920,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-05-0124"
+   "id": "cityparks-2026-12-05-0112"
   },
   {
    "title": "12/5 Myrtle Ave Clean Up at Forest Park",
@@ -3202,7 +2940,28 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-05-0125",
+   "id": "forestparktrust-2026-12-05-0113",
+   "verified": true
+  },
+  {
+   "title": "APA Volunteer Day - Final Park Beautification Day of 2026!",
+   "start": "2026-12-05T10:00:00",
+   "end": "2026-12-05T12:00:00",
+   "all_day": false,
+   "venue": "Astoria Park",
+   "borough": "",
+   "address": "",
+   "description": "Let’s keep Astoria Park looking great — All are welcome!",
+   "url": "https://www.astoriaparkalliance.org/events/2026-12-5/astoria-park-cleanup-community-volunteer-da/08-27-ye6pr-ya5zx-kmth3-smxz6-3alky",
+   "image": "https://images.squarespace-cdn.com/content/v1/567818daa12f4431fe768038/1627666691637-JO7CJLG0EM0UKAYRLBDV/IMG_2777.JPG?format=1500w",
+   "kind": "Astoria Park Alliance",
+   "format": "In person",
+   "free": false,
+   "source": "Astoria Park Alliance",
+   "source_key": "astoriapark",
+   "source_url": "https://www.astoriaparkalliance.org/",
+   "need": "other",
+   "id": "astoriapark-2026-12-05-0114",
    "verified": true
   },
   {
@@ -3225,7 +2984,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-05-0126"
+   "id": "lesec-2026-12-05-0115"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -3247,7 +3006,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-05-0127",
+   "id": "randalls-2026-12-05-0116",
    "verified": true
   },
   {
@@ -3270,7 +3029,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-05-0128"
+   "id": "cmom-2026-12-05-0117"
   },
   {
    "title": "Culture Shop",
@@ -3290,7 +3049,7 @@
    "source_key": "noblemaritime",
    "source_url": "https://www.noblemaritime.org/",
    "need": "other",
-   "id": "noblemaritime-2026-12-05-0129",
+   "id": "noblemaritime-2026-12-05-0118",
    "verified": true
   },
   {
@@ -3313,7 +3072,7 @@
    "source_key": "simuseum",
    "source_url": "https://www.statenislandmuseum.org/",
    "need": "other",
-   "id": "simuseum-2026-12-05-0130",
+   "id": "simuseum-2026-12-05-0119",
    "verified": true,
    "photo": "assets/events/5d6385edcd3da34e.webp",
    "photo_w": 640,
@@ -3337,7 +3096,8 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-05-0131"
+   "id": "jbrpc-2026-12-05-0120",
+   "verified": true
   },
   {
    "title": "Mobile Pantry 12/05/2026",
@@ -3359,7 +3119,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-05-0132"
+   "id": "foodbank-2026-12-05-0121"
   },
   {
    "title": "Public Tours",
@@ -3381,7 +3141,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2026-12-05-0133",
+   "id": "wyckoff-2026-12-05-0122",
    "verified": true
   },
   {
@@ -3404,7 +3164,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-05-0134"
+   "id": "cmom-2026-12-05-0123"
   },
   {
    "title": "Public Walking Tour- Chinatown: A Walk through History",
@@ -3426,7 +3186,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-05-0135"
+   "id": "moca-2026-12-05-0124"
   },
   {
    "title": "Christmas Party in Washington Market Park",
@@ -3448,7 +3208,7 @@
    "source_key": "friends-of-washington-market-park",
    "source_url": "https://www.washingtonmarketpark.org/",
    "checked": "2026-10-10",
-   "id": "friends-of-washington-market-park-2026-12-05-0136",
+   "id": "friends-of-washington-market-park-2026-12-05-0125",
    "verified": true,
    "photo": "assets/events/4c29c5eb9475984a.webp",
    "photo_w": 640,
@@ -3472,7 +3232,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "need": "other",
-   "id": "historic-richmond-town-2026-12-05-0137",
+   "id": "historic-richmond-town-2026-12-05-0126",
    "verified": true
   },
   {
@@ -3495,7 +3255,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-05-0138"
+   "id": "sichildrens-2026-12-05-0127"
   },
   {
    "title": "Photos with Santa – Bushwick",
@@ -3517,7 +3277,7 @@
    "source_key": "betances",
    "source_url": "https://www.betances.org/",
    "need": "doctor",
-   "id": "betances-2026-12-05-0139",
+   "id": "betances-2026-12-05-0128",
    "verified": true,
    "photo": "assets/events/d46bf36e751d49ce.webp",
    "photo_w": 640,
@@ -3543,7 +3303,28 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-05-0140"
+   "id": "sichildrens-2026-12-05-0129"
+  },
+  {
+   "title": "Astoria Park Alliance End of Year Social",
+   "start": "2026-12-05T12:30:00",
+   "end": "2026-12-05T14:00:00",
+   "all_day": false,
+   "venue": "Astoria Park",
+   "borough": "Queens",
+   "address": "",
+   "description": "Celebrating a job well done in Astoria Park in 2026",
+   "url": "https://www.astoriaparkalliance.org/events/2026/12/social-e49286-wapp2",
+   "image": "https://images.squarespace-cdn.com/content/v1/567818daa12f4431fe768038/1795878519302-VAADVFE3CWKALQYYFQFJ/PHOTO-2026-11-24-10-58-06.jpg?format=1500w",
+   "kind": "Astoria Park Alliance",
+   "format": "In person",
+   "free": false,
+   "source": "Astoria Park Alliance",
+   "source_key": "astoriapark",
+   "source_url": "https://www.astoriaparkalliance.org/",
+   "need": "other",
+   "id": "astoriapark-2026-12-05-0130",
+   "verified": true
   },
   {
    "title": "A Taste of Home: Queens Memoirists",
@@ -3563,7 +3344,7 @@
    "source_key": "latimer",
    "source_url": "https://www.latimernow.org/",
    "need": "other",
-   "id": "latimer-2026-12-05-0141"
+   "id": "latimer-2026-12-05-0131"
   },
   {
    "title": "Holidays In The Garden: Tree Lighting",
@@ -3583,7 +3364,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-05-0142"
+   "id": "jbrpc-2026-12-05-0132"
   },
   {
    "title": "MOCACREATE: Landscape in Miniature with Teaching Artist Yu Rong",
@@ -3605,7 +3386,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-05-0143"
+   "id": "moca-2026-12-05-0133"
   },
   {
    "title": "Sinterklaas – Saint Nicholas Day!",
@@ -3627,7 +3408,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2026-12-05-0144",
+   "id": "wyckoff-2026-12-05-0134",
    "verified": true,
    "photo": "assets/events/5c7e20ee6ff96164.webp",
    "photo_w": 640,
@@ -3651,7 +3432,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-05-0145"
+   "id": "forestparktrust-2026-12-05-0135"
   },
   {
    "title": "Damayan Annual Holiday Party & Fundraiser",
@@ -3671,7 +3452,7 @@
    "source_key": "damayan",
    "source_url": "https://www.damayanmigrants.org/",
    "need": "other",
-   "id": "damayan-2026-12-05-0146",
+   "id": "damayan-2026-12-05-0136",
    "verified": true
   },
   {
@@ -3693,7 +3474,7 @@
    "source_key": "fortgreenepark",
    "source_url": "https://www.fortgreenepark.org/",
    "need": "other",
-   "id": "fortgreenepark-2026-12-05-0147",
+   "id": "fortgreenepark-2026-12-05-0137",
    "verified": true
   },
   {
@@ -3717,7 +3498,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-05-0148"
+   "id": "riverside-2026-12-05-0138"
   },
   {
    "title": "LEGO and Lights",
@@ -3737,7 +3518,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-05-0149",
+   "id": "sijcc-2026-12-05-0139",
    "verified": true
   },
   {
@@ -3760,11 +3541,8 @@
    "source_key": "brooklynbp",
    "source_url": "https://www.brooklynbp.nyc.gov/",
    "need": "civic",
-   "id": "brooklynbp-2026-12-06-0150",
-   "verified": true,
-   "photo": "assets/events/eddb5fe8b72e05cf.webp",
-   "photo_w": 640,
-   "photo_h": 480
+   "id": "brooklynbp-2026-12-06-0140",
+   "verified": true
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -3786,7 +3564,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-06-0151"
+   "id": "lesec-2026-12-06-0141"
   },
   {
    "title": "Food scrap drop-off: Tompkins Square Greenmarket",
@@ -3808,7 +3586,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-06-0152"
+   "id": "lesec-2026-12-06-0142"
   },
   {
    "title": "It’s My Park at Franz Sigel Park",
@@ -3831,7 +3609,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-06-0153"
+   "id": "cityparks-2026-12-06-0143"
   },
   {
    "title": "Sunday Greenmarket at Bartel-Pritchard Square",
@@ -3854,7 +3632,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-06-0154"
+   "id": "prospect-2026-12-06-0144"
   },
   {
    "title": "It’s My Park at Ewen Park",
@@ -3877,7 +3655,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-06-0155"
+   "id": "cityparks-2026-12-06-0145"
   },
   {
    "title": "Birdwatching: First Sunday Outings",
@@ -3900,7 +3678,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-06-0156"
+   "id": "prospect-2026-12-06-0146"
   },
   {
    "title": "Electronics recycling: Cunningham Park",
@@ -3922,7 +3700,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-06-0157"
+   "id": "lesec-2026-12-06-0147"
   },
   {
    "title": "It’s My Park at Henry Hudson Park",
@@ -3945,7 +3723,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-06-0158"
+   "id": "cityparks-2026-12-06-0148"
   },
   {
    "title": "Park Pals at Floyd Bennett Field: Winter Wonders",
@@ -3965,7 +3743,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-06-0159"
+   "id": "jbrpc-2026-12-06-0149"
   },
   {
    "title": "Urban Park Rangers | Doggie Day Hike",
@@ -3988,7 +3766,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-06-0160"
+   "id": "prospect-2026-12-06-0150"
   },
   {
    "title": "Dancing Dreidels",
@@ -4010,7 +3788,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-06-0161"
+   "id": "cmom-2026-12-06-0151"
   },
   {
    "title": "Culture Shop",
@@ -4030,7 +3808,7 @@
    "source_key": "noblemaritime",
    "source_url": "https://www.noblemaritime.org/",
    "need": "other",
-   "id": "noblemaritime-2026-12-06-0162",
+   "id": "noblemaritime-2026-12-06-0152",
    "verified": true
   },
   {
@@ -4052,7 +3830,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2026-12-06-0163",
+   "id": "essexmarket-2026-12-06-0153",
    "verified": true
   },
   {
@@ -4075,7 +3853,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-06-0164"
+   "id": "cmom-2026-12-06-0154"
   },
   {
    "title": "Ned’s Feast at The Ned NoMad",
@@ -4098,7 +3876,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-06-0165"
+   "id": "flatironnomad-2026-12-06-0155"
   },
   {
    "title": "ShopRite Kidz Cook: Holiday Cookies",
@@ -4120,7 +3898,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-06-0166"
+   "id": "sichildrens-2026-12-06-0156"
   },
   {
    "title": "Weekend Walk-In! Workshop: Glittering Giftwrap",
@@ -4142,7 +3920,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-06-0167"
+   "id": "sichildrens-2026-12-06-0157"
   },
   {
    "title": "Music and Marks Performance and Artmaking: Happy Hanukkah with Meshuganah Mambo!",
@@ -4164,7 +3942,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-06-0168"
+   "id": "cmom-2026-12-06-0158"
   },
   {
    "title": "Winter Wonder",
@@ -4186,7 +3964,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-06-0169",
+   "id": "qbg-2026-12-06-0159",
    "verified": true
   },
   {
@@ -4209,7 +3987,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-07-0170"
+   "id": "cmom-2026-12-07-0160"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -4231,7 +4009,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-07-0171"
+   "id": "lesec-2026-12-07-0161"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -4253,7 +4031,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-07-0172"
+   "id": "lesec-2026-12-07-0162"
   },
   {
    "title": "Food scrap drop-off: Grand and Clinton",
@@ -4275,7 +4053,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-07-0173"
+   "id": "lesec-2026-12-07-0163"
   },
   {
    "title": "Compost Build Community Volunteer Days",
@@ -4297,7 +4075,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-07-0174"
+   "id": "qbg-2026-12-07-0164"
   },
   {
    "title": "Sexual Health Mobile Medical Unit",
@@ -4320,7 +4098,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-07-0175"
+   "id": "prospect-2026-12-07-0165"
   },
   {
    "title": "Fall Bodyroll in the Field House",
@@ -4343,7 +4121,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-07-0176"
+   "id": "riverside-2026-12-07-0166"
   },
   {
    "title": "Meet Fort Greene Park's Urban Park Rangers",
@@ -4364,7 +4142,7 @@
    "source_key": "fortgreenepark",
    "source_url": "https://www.fortgreenepark.org/",
    "need": "other",
-   "id": "fortgreenepark-2026-12-07-0177",
+   "id": "fortgreenepark-2026-12-07-0167",
    "verified": true
   },
   {
@@ -4387,7 +4165,7 @@
    "source_key": "brooklynbp",
    "source_url": "https://www.brooklynbp.nyc.gov/",
    "need": "civic",
-   "id": "brooklynbp-2026-12-07-0178",
+   "id": "brooklynbp-2026-12-07-0168",
    "verified": true
   },
   {
@@ -4410,7 +4188,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-07-0179",
+   "id": "manhattancb1-2026-12-07-0169",
    "verified": true
   },
   {
@@ -4434,7 +4212,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-07-0180"
+   "id": "prospect-2026-12-07-0170"
   },
   {
    "title": "Living with Anxiety (Virtual)",
@@ -4456,7 +4234,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-07-0181"
+   "id": "nami-2026-12-07-0171"
   },
   {
    "title": "Black Minds Matter Family & Friends (Virtual)",
@@ -4478,7 +4256,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-07-0182"
+   "id": "nami-2026-12-07-0172"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -4500,7 +4278,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-08-0183"
+   "id": "lesec-2026-12-08-0173"
   },
   {
    "title": "Bodyweight Blast in the Field House",
@@ -4523,7 +4301,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-08-0184"
+   "id": "riverside-2026-12-08-0174"
   },
   {
    "title": "Dancing Dreidels",
@@ -4545,7 +4323,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-08-0185"
+   "id": "cmom-2026-12-08-0175"
   },
   {
    "title": "Holiday Circle Time with Benjamin",
@@ -4567,7 +4345,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-08-0186"
+   "id": "cmom-2026-12-08-0176"
   },
   {
    "title": "Mobile Pantry 12/08/2026",
@@ -4589,7 +4367,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-08-0187"
+   "id": "foodbank-2026-12-08-0177"
   },
   {
    "title": "Winter Metropolis",
@@ -4611,7 +4389,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-08-0188"
+   "id": "cmom-2026-12-08-0178"
   },
   {
    "title": "Spirituality Speaks (Virtual)",
@@ -4633,7 +4411,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-08-0189"
+   "id": "nami-2026-12-08-0179"
   },
   {
    "title": "Living with Addiction and Mental Health Challenges (Virtual)",
@@ -4655,7 +4433,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-08-0190"
+   "id": "nami-2026-12-08-0180"
   },
   {
    "title": "Education & Culture Committee",
@@ -4677,7 +4455,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-08-0191"
+   "id": "manhattancb1-2026-12-08-0181"
   },
   {
    "title": "Grand Army Plaza Menorah Lighting",
@@ -4700,7 +4478,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-08-0192"
+   "id": "prospect-2026-12-08-0182"
   },
   {
    "title": "Peer-to-Peer Grads (Virtual)",
@@ -4722,7 +4500,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-08-0193"
+   "id": "nami-2026-12-08-0183"
   },
   {
    "title": "Scraps & Craft Workshop: Zero Waste Holiday Ornaments",
@@ -4744,7 +4522,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-08-0194"
+   "id": "lesec-2026-12-08-0184"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -4766,7 +4544,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-09-0195"
+   "id": "lesec-2026-12-09-0185"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -4788,7 +4566,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-09-0196"
+   "id": "lesec-2026-12-09-0186"
   },
   {
    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
@@ -4811,7 +4589,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-09-0197"
+   "id": "prospect-2026-12-09-0187"
   },
   {
    "title": "Food scrap drop-off: East Broadway",
@@ -4833,7 +4611,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-09-0198"
+   "id": "lesec-2026-12-09-0188"
   },
   {
    "title": "History of Deinstitutionalization – Part 2",
@@ -4855,7 +4633,7 @@
    "source_key": "cidny",
    "source_url": "https://www.cidny.org/",
    "need": "disability",
-   "id": "cidny-2026-12-09-0199",
+   "id": "cidny-2026-12-09-0189",
    "verified": true
   },
   {
@@ -4879,7 +4657,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-09-0200"
+   "id": "riverside-2026-12-09-0190"
   },
   {
    "title": "Team RIVER Volunteers",
@@ -4901,7 +4679,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-09-0201"
+   "id": "randalls-2026-12-09-0191"
   },
   {
    "title": "It’s My Park at Seth Low Playground/ Bealin Square",
@@ -4924,7 +4702,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-09-0202"
+   "id": "cityparks-2026-12-09-0192"
   },
   {
    "title": "Dancing Dreidels",
@@ -4946,7 +4724,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-09-0203"
+   "id": "cmom-2026-12-09-0193"
   },
   {
    "title": "Mobile Pantry 12/09/2026",
@@ -4968,7 +4746,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-09-0204"
+   "id": "foodbank-2026-12-09-0194"
   },
   {
    "title": "Family and Friends of People with Co-Occurring Disorders (In Person)",
@@ -4990,7 +4768,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-09-0205"
+   "id": "nami-2026-12-09-0195"
   },
   {
    "title": "Mobile Pantry 12/09/2026",
@@ -5012,7 +4790,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-09-0206"
+   "id": "foodbank-2026-12-09-0196"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -5034,7 +4812,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-09-0207"
+   "id": "sichildrens-2026-12-09-0197"
   },
   {
    "title": "Winter Metropolis",
@@ -5056,7 +4834,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-09-0208"
+   "id": "cmom-2026-12-09-0198"
   },
   {
    "title": "Candle Crafting and Hanukkah Puppet Play",
@@ -5078,7 +4856,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-09-0209"
+   "id": "cmom-2026-12-09-0199"
   },
   {
    "title": "Coping with Chronic Illness & Mental Health Challenges",
@@ -5100,7 +4878,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-09-0210"
+   "id": "nami-2026-12-09-0200"
   },
   {
    "title": "Grand Army Plaza Menorah Lighting",
@@ -5123,7 +4901,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-09-0211"
+   "id": "prospect-2026-12-09-0201"
   },
   {
    "title": "Licensing & Permits Committee",
@@ -5145,7 +4923,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-09-0212"
+   "id": "manhattancb1-2026-12-09-0202"
   },
   {
    "title": "Oda a Volcán",
@@ -5165,7 +4943,7 @@
    "source_key": "clemente",
    "source_url": "https://www.theclementecenter.org/",
    "need": "other",
-   "id": "clemente-2026-12-09-0213",
+   "id": "clemente-2026-12-09-0203",
    "verified": true
   },
   {
@@ -5188,7 +4966,7 @@
    "source_key": "brooklynbp",
    "source_url": "https://www.brooklynbp.nyc.gov/",
    "need": "civic",
-   "id": "brooklynbp-2026-12-09-0214",
+   "id": "brooklynbp-2026-12-09-0204",
    "verified": true
   },
   {
@@ -5211,7 +4989,7 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-12-09-0215"
+   "id": "brooklyncb6-2026-12-09-0205"
   },
   {
    "title": "Let’s Get Outside: Engaging Youth in Park Stewardship",
@@ -5234,7 +5012,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-09-0216"
+   "id": "cityparks-2026-12-09-0206"
   },
   {
    "title": "NAMI Connection (Virtual)",
@@ -5256,7 +5034,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-09-0217"
+   "id": "nami-2026-12-09-0207"
   },
   {
    "title": "The Jazz Gallery: Hannah Marks",
@@ -5279,7 +5057,30 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-09-0218"
+   "id": "flatironnomad-2026-12-09-0208"
+  },
+  {
+   "title": "Business & Economic Development Committee Meeting",
+   "start": "2026-12-09T19:30:00",
+   "end": "2026-12-09T21:30:00",
+   "all_day": false,
+   "venue": "Virtual",
+   "borough": "",
+   "address": "",
+   "description": "Meeting of the Business & Economic Development Committee",
+   "url": "https://queenscb3.cityofnewyork.us/event/business-economic-development-committee-meeting-56/",
+   "image": "https://queenscb3.cityofnewyork.us/wp-content/uploads/2020/10/pds23tp-e1602453422135.jpg",
+   "fit": null,
+   "kind": "Committee Meeting",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "Queens Community Board 3",
+   "source_key": "queenscb3",
+   "source_url": "https://queenscb3.cityofnewyork.us/",
+   "need": "civic",
+   "id": "queenscb3-2026-12-09-0209",
+   "verified": true
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -5301,7 +5102,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-10-0219"
+   "id": "lesec-2026-12-10-0210"
   },
   {
    "title": "Sexual Health Mobile Medical Unit",
@@ -5324,7 +5125,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-10-0220"
+   "id": "prospect-2026-12-10-0211"
   },
   {
    "title": "Winter Corps",
@@ -5347,7 +5148,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-10-0221"
+   "id": "prospect-2026-12-10-0212"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -5369,7 +5170,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2026-12-10-0222",
+   "id": "chasi-2026-12-10-0213",
    "verified": true
   },
   {
@@ -5392,7 +5193,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-10-0223"
+   "id": "cmom-2026-12-10-0214"
   },
   {
    "title": "Mobile Pantry 12/10/2026",
@@ -5414,7 +5215,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-10-0224"
+   "id": "foodbank-2026-12-10-0215"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -5436,7 +5237,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-10-0225"
+   "id": "sichildrens-2026-12-10-0216"
   },
   {
    "title": "Winter Metropolis",
@@ -5458,7 +5259,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-10-0226"
+   "id": "cmom-2026-12-10-0217"
   },
   {
    "title": "The Mitten by Jan Brett inspired Sensory Bin",
@@ -5480,7 +5281,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-10-0227"
+   "id": "cmom-2026-12-10-0218"
   },
   {
    "title": "Karaoke for a Cause",
@@ -5500,7 +5301,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-10-0228"
+   "id": "sijcc-2026-12-10-0219"
   },
   {
    "title": "Teen Support Group 14-18 (Virtual)",
@@ -5522,7 +5323,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-10-0229"
+   "id": "nami-2026-12-10-0220"
   },
   {
    "title": "Financial Empowerment Session 5 – English",
@@ -5544,7 +5345,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-10-0230"
+   "id": "foodbank-2026-12-10-0221"
   },
   {
    "title": "Grand Army Plaza Menorah Lighting",
@@ -5567,7 +5368,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-10-0231"
+   "id": "prospect-2026-12-10-0222"
   },
   {
    "title": "Landmarks & Preservation Committee",
@@ -5589,7 +5390,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-10-0232"
+   "id": "manhattancb1-2026-12-10-0223"
   },
   {
    "title": "Spanglish (Virtual)",
@@ -5611,7 +5412,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-10-0233"
+   "id": "nami-2026-12-10-0224"
   },
   {
    "title": "MOCA x NYAFF Film Club: Full Moon in New York",
@@ -5633,7 +5434,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-10-0234"
+   "id": "moca-2026-12-10-0225"
   },
   {
    "title": "NAMI Connection (In Person)",
@@ -5655,7 +5456,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-10-0235"
+   "id": "nami-2026-12-10-0226"
   },
   {
    "title": "Master Composter Info Session",
@@ -5677,7 +5478,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-10-0236"
+   "id": "lesec-2026-12-10-0227"
   },
   {
    "title": "Normal New York: Not-A-Normal Holiday Show",
@@ -5700,7 +5501,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-11-0237",
+   "id": "flatironnomad-2026-12-11-0228",
    "verified": true
   },
   {
@@ -5723,7 +5524,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-11-0238"
+   "id": "lesec-2026-12-11-0229"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -5745,7 +5546,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-11-0239"
+   "id": "lesec-2026-12-11-0230"
   },
   {
    "title": "Deep Water Workout",
@@ -5765,7 +5566,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-11-0240"
+   "id": "sijcc-2026-12-11-0231"
   },
   {
    "title": "12/11 Restoration Fridays at Forest Park",
@@ -5785,7 +5586,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-11-0241"
+   "id": "forestparktrust-2026-12-11-0232"
   },
   {
    "title": "Living Life Up",
@@ -5807,7 +5608,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-11-0242"
+   "id": "chasi-2026-12-11-0233"
   },
   {
    "title": "Evergreen Exchange Ornaments",
@@ -5829,7 +5630,7 @@
    "source_key": "cmom",
    "source_url": "https://cmom.org/",
    "need": "family",
-   "id": "cmom-2026-12-11-0243"
+   "id": "cmom-2026-12-11-0234"
   },
   {
    "title": "Relapse Prevention",
@@ -5851,7 +5652,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-11-0244"
+   "id": "chasi-2026-12-11-0235"
   },
   {
    "title": "Mobile Pantry 12/11/2026",
@@ -5873,7 +5674,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-11-0245"
+   "id": "foodbank-2026-12-11-0236"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -5895,7 +5696,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-11-0246"
+   "id": "chasi-2026-12-11-0237"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -5917,7 +5718,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-11-0247"
+   "id": "sichildrens-2026-12-11-0238"
   },
   {
    "title": "Wellness Chats (Virtual)",
@@ -5939,7 +5740,51 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-11-0248"
+   "id": "nami-2026-12-11-0239"
+  },
+  {
+   "title": "Winter Metropolis",
+   "start": "2026-12-11T14:00:00",
+   "end": "2026-12-11T16:15:00",
+   "all_day": false,
+   "venue": "Inside Art",
+   "borough": "",
+   "address": "",
+   "description": "Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and joyful holiday scenes that reflect this…",
+   "url": "https://cmom.org/event/winter-metropolis/2026-12-11/",
+   "image": null,
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-12-11-0240"
+  },
+  {
+   "title": "The Mitten by Jan Brett inspired Sensory Bin",
+   "start": "2026-12-11T14:45:00",
+   "end": "2026-12-11T15:45:00",
+   "all_day": false,
+   "venue": "PlayWorks",
+   "borough": "",
+   "address": "",
+   "description": "Explore a small winter forest with your hands! Find the different animals in the snow while you learn about camouflage and how these animals stay warm in the winter. Keep an eye out for a special white “mitten” in this Jan Brett inspired sensory bin.",
+   "url": "https://cmom.org/event/the-mitten-by-jan-brett-inspired-sensory-bin/2026-12-11/",
+   "image": null,
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-12-11-0241"
   },
   {
    "title": "Grand Army Plaza Menorah Lighting",
@@ -5962,7 +5807,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-11-0249"
+   "id": "prospect-2026-12-11-0242"
   },
   {
    "title": "Hearing Voices (Virtual)",
@@ -5984,7 +5829,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-11-0250"
+   "id": "nami-2026-12-11-0243"
   },
   {
    "title": "Candlelight Tours",
@@ -6004,7 +5849,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "need": "other",
-   "id": "historic-richmond-town-2026-12-11-0251"
+   "id": "historic-richmond-town-2026-12-11-0244"
   },
   {
    "title": "Black Minds Matter (Virtual)",
@@ -6026,7 +5871,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-11-0252"
+   "id": "nami-2026-12-11-0245"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -6048,7 +5893,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-12-0253"
+   "id": "lesec-2026-12-12-0246"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -6070,7 +5915,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-12-0254"
+   "id": "lesec-2026-12-12-0247"
   },
   {
    "title": "Greenmarket at Grand Army Plaza",
@@ -6093,7 +5938,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-12-0255"
+   "id": "prospect-2026-12-12-0248"
   },
   {
    "title": "It’s My Park at De Witt Clinton Park",
@@ -6116,7 +5961,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-12-0256"
+   "id": "cityparks-2026-12-12-0249"
   },
   {
    "title": "It’s My Park at Joseph Austin Playground",
@@ -6139,7 +5984,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-12-0257"
+   "id": "cityparks-2026-12-12-0250"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -6162,7 +6007,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-12-0258"
+   "id": "cityparks-2026-12-12-0251"
   },
   {
    "title": "12/12 Clean Up and Bulb Planting at Highland Park",
@@ -6182,7 +6027,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-12-0259"
+   "id": "forestparktrust-2026-12-12-0252"
   },
   {
    "title": "12/12 Trail Restoration at Forest Park",
@@ -6202,7 +6047,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-12-0260"
+   "id": "forestparktrust-2026-12-12-0253"
   },
   {
    "title": "Introduction to Birdwatching Outings",
@@ -6225,7 +6070,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-12-0261"
+   "id": "prospect-2026-12-12-0254"
   },
   {
    "title": "Volunteer Day: Leaf No Trace",
@@ -6246,7 +6091,7 @@
    "source_key": "fortgreenepark",
    "source_url": "https://www.fortgreenepark.org/",
    "need": "other",
-   "id": "fortgreenepark-2026-12-12-0262",
+   "id": "fortgreenepark-2026-12-12-0255",
    "verified": true
   },
   {
@@ -6269,7 +6114,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-12-0263"
+   "id": "randalls-2026-12-12-0256"
   },
   {
    "title": "Mobile Pantry 12/12/2026",
@@ -6291,7 +6136,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-12-0264"
+   "id": "foodbank-2026-12-12-0257"
   },
   {
    "title": "S.T.E.A.M Saturday: Seasonal Survival",
@@ -6311,7 +6156,7 @@
    "source_key": "latimer",
    "source_url": "https://www.latimernow.org/",
    "need": "other",
-   "id": "latimer-2026-12-12-0265"
+   "id": "latimer-2026-12-12-0258"
   },
   {
    "title": "Urban Park Rangers | Puppet Making and Puppet Show",
@@ -6334,7 +6179,51 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-12-0266"
+   "id": "prospect-2026-12-12-0259"
+  },
+  {
+   "title": "The Mitten by Jan Brett inspired Sensory Bin",
+   "start": "2026-12-12T11:15:00",
+   "end": "2026-12-12T12:15:00",
+   "all_day": false,
+   "venue": "PlayWorks",
+   "borough": "",
+   "address": "",
+   "description": "Explore a small winter forest with your hands! Find the different animals in the snow while you learn about camouflage and how these animals stay warm in the winter. Keep an eye out for a special white “mitten” in this Jan Brett inspired sensory bin.",
+   "url": "https://cmom.org/event/the-mitten-by-jan-brett-inspired-sensory-bin/2026-12-12/1/",
+   "image": null,
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-12-12-0260"
+  },
+  {
+   "title": "Exploring The Magic Flute with the Metropolitan Opera",
+   "start": "2026-12-12T11:30:00",
+   "end": "2026-12-12T12:15:00",
+   "all_day": false,
+   "venue": "Inside Art",
+   "borough": "",
+   "address": "",
+   "description": "Join the Metropolitan Opera to explore Mozart’s The Magic Flute through hands-on activities, games, and more—including special performances by musicians from the Met’s Lindemann Young Artist Development Program. Designed for young children and families, this…",
+   "url": "https://cmom.org/event/exploring-the-magic-flute-with-the-metropolitan-opera/",
+   "image": null,
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-12-12-0261"
   },
   {
    "title": "Holiday Market with Heart of Dinner & KEM NYC",
@@ -6355,7 +6244,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2026-12-12-0267"
+   "id": "essexmarket-2026-12-12-0262"
   },
   {
    "title": "Winter Wreath Workshop",
@@ -6377,7 +6266,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-12-0268"
+   "id": "randalls-2026-12-12-0263"
   },
   {
    "title": "Weekend Walk-In! Workshop: Glittering Giftwrap",
@@ -6399,7 +6288,29 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-12-0269"
+   "id": "sichildrens-2026-12-12-0264"
+  },
+  {
+   "title": "Winter Metropolis",
+   "start": "2026-12-12T14:00:00",
+   "end": "2026-12-12T16:15:00",
+   "all_day": false,
+   "venue": "Inside Art",
+   "borough": "",
+   "address": "",
+   "description": "Join us as CMOM transforms into a sprawling winter city entirely created by you! Add to our collaborative installation, by designing glowing decorations, mini architectural sculptures, tiny transportation systems, and joyful holiday scenes that reflect this…",
+   "url": "https://cmom.org/event/winter-metropolis/2026-12-12/",
+   "image": null,
+   "fit": null,
+   "kind": "Drop-in Programs",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Children's Museum of Manhattan",
+   "source_key": "cmom",
+   "source_url": "https://cmom.org/",
+   "need": "family",
+   "id": "cmom-2026-12-12-0265"
   },
   {
    "title": "Yuletide Celebration with National Asian Artists Project",
@@ -6421,7 +6332,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-12-0270",
+   "id": "moca-2026-12-12-0266",
    "verified": true
   },
   {
@@ -6444,7 +6355,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-12-0271"
+   "id": "sichildrens-2026-12-12-0267"
   },
   {
    "title": "Remesas y Sobremesa: Carry for HISTORIAS",
@@ -6464,7 +6375,7 @@
    "source_key": "clemente",
    "source_url": "https://www.theclementecenter.org/",
    "need": "other",
-   "id": "clemente-2026-12-12-0272",
+   "id": "clemente-2026-12-12-0268",
    "verified": true
   },
   {
@@ -6485,7 +6396,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-12-0273"
+   "id": "sijcc-2026-12-12-0269"
   },
   {
    "title": "Stargazing at Floyd Bennett Field",
@@ -6505,7 +6416,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-12-0274"
+   "id": "jbrpc-2026-12-12-0270"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -6527,7 +6438,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-13-0275"
+   "id": "lesec-2026-12-13-0271"
   },
   {
    "title": "Food scrap drop-off: Tompkins Square Greenmarket",
@@ -6549,7 +6460,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-13-0276"
+   "id": "lesec-2026-12-13-0272"
   },
   {
    "title": "Sunday Greenmarket at Bartel-Pritchard Square",
@@ -6572,7 +6483,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-13-0277"
+   "id": "prospect-2026-12-13-0273"
   },
   {
    "title": "It’s My Park at Forest Park",
@@ -6595,7 +6506,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-13-0278"
+   "id": "cityparks-2026-12-13-0274"
   },
   {
    "title": "Winter Birding at Floyd Bennett Field with JBRPC and NYC Bird Alliance",
@@ -6615,7 +6526,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-13-0279"
+   "id": "jbrpc-2026-12-13-0275"
   },
   {
    "title": "It’s My Park at Grover Cleveland Playground",
@@ -6638,7 +6549,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-13-0280"
+   "id": "cityparks-2026-12-13-0276"
   },
   {
    "title": "It’s My Park at Sunset Park",
@@ -6661,7 +6572,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-13-0281"
+   "id": "cityparks-2026-12-13-0277"
   },
   {
    "title": "39th Annual Holiday Tour",
@@ -6681,7 +6592,7 @@
    "source_key": "latimer",
    "source_url": "https://www.latimernow.org/",
    "need": "other",
-   "id": "latimer-2026-12-13-0282"
+   "id": "latimer-2026-12-13-0278"
   },
   {
    "title": "Photos with Santa _ LES",
@@ -6703,7 +6614,7 @@
    "source_key": "betances",
    "source_url": "https://www.betances.org/",
    "need": "doctor",
-   "id": "betances-2026-12-13-0283",
+   "id": "betances-2026-12-13-0279",
    "verified": true
   },
   {
@@ -6726,7 +6637,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-13-0284"
+   "id": "sichildrens-2026-12-13-0280"
   },
   {
    "title": "Skate with Santa at Lakeside",
@@ -6749,7 +6660,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-13-0285"
+   "id": "prospect-2026-12-13-0281"
   },
   {
    "title": "Oy, it's Christmas!",
@@ -6769,7 +6680,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-13-0286"
+   "id": "sijcc-2026-12-13-0282"
   },
   {
    "title": "Crazy Science: Liquid Nitrogen",
@@ -6791,7 +6702,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-13-0287"
+   "id": "sichildrens-2026-12-13-0283"
   },
   {
    "title": "Astronomy: Geminids Meteor Shower",
@@ -6811,7 +6722,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2026-12-13-0288"
+   "id": "jbrpc-2026-12-13-0284"
   },
   {
    "title": "Food scrap drop-off: Mathews-Palmer Park",
@@ -6833,7 +6744,7 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-14-0289"
+   "id": "lesec-2026-12-14-0285"
   },
   {
    "title": "Food scrap drop-off: Union Square",
@@ -6855,7 +6766,29 @@
    "source_key": "lesec",
    "source_url": "https://www.lesecologycenter.org/",
    "need": "other",
-   "id": "lesec-2026-12-14-0290"
+   "id": "lesec-2026-12-14-0286"
+  },
+  {
+   "title": "Food scrap drop-off: Grand and Clinton",
+   "start": "2026-12-14T09:00:00",
+   "end": "2026-12-14T16:00:00",
+   "all_day": false,
+   "venue": "Grand & Clinton",
+   "borough": "Manhattan",
+   "address": "",
+   "description": "Bring your food scraps to the NYC Compost Project’s morning commuter drop-off location at Grand and Clinton Street. For more information, please visit our composting page.",
+   "url": "https://www.lesecologycenter.org/calendar/grand-and-clinton-2-2/2026-12-14/",
+   "image": "https://www.lesecologycenter.org/wp-content/uploads/tribe_events/mathews-palmer-park/Compost-Site-Featured-Image.jpg",
+   "fit": null,
+   "kind": "Compost Drop-Off Grand & Clinton",
+   "format": "In person",
+   "free": true,
+   "alt_url": null,
+   "source": "Lower East Side Ecology Center",
+   "source_key": "lesec",
+   "source_url": "https://www.lesecologycenter.org/",
+   "need": "other",
+   "id": "lesec-2026-12-14-0287"
   },
   {
    "title": "Compost Build Community Volunteer Days",
@@ -6877,7 +6810,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-14-0291"
+   "id": "qbg-2026-12-14-0288"
   },
   {
    "title": "Sexual Health Mobile Medical Unit",
@@ -6900,7 +6833,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-14-0292"
+   "id": "prospect-2026-12-14-0289"
   },
   {
    "title": "Fall Bodyroll in the Field House",
@@ -6923,7 +6856,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-14-0293"
+   "id": "riverside-2026-12-14-0290"
   },
   {
    "title": "Land Use, Zoning & Economic Development Committee",
@@ -6945,7 +6878,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-14-0294"
+   "id": "manhattancb1-2026-12-14-0291"
   },
   {
    "title": "Living With Thoughts of Suicide (Virtual)",
@@ -6967,7 +6900,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-14-0295"
+   "id": "nami-2026-12-14-0292"
   },
   {
    "title": "December 2026 Board Meeting",
@@ -6989,8 +6922,30 @@
    "source_key": "cb14brooklyn",
    "source_url": "https://cb14brooklyn.com/",
    "need": "civic",
-   "id": "cb14brooklyn-2026-12-14-0296",
+   "id": "cb14brooklyn-2026-12-14-0293",
    "verified": true
+  },
+  {
+   "title": "Food scrap drop-off: Mathews-Palmer Park",
+   "start": "2026-12-15T07:00:00",
+   "end": "2026-12-15T18:00:00",
+   "all_day": false,
+   "venue": "Mathews–Palmer Park",
+   "borough": "Manhattan",
+   "address": "445 W 45th St",
+   "description": "Thank you for participating in the Hell’s Kitchen Commons Food Scrap Drop-Off. Hell’s Kitchen Commons accepts food scraps at Mathews Palmer Park (45th between 9th/10th Ave) during the park’s open hours. This is a community-managed compost drop-off site.…",
+   "url": "https://www.lesecologycenter.org/calendar/mathews-palmer-park/2026-12-15/",
+   "image": "https://www.lesecologycenter.org/wp-content/uploads/tribe_events/mathews-palmer-park/Compost-Site-Featured-Image.jpg",
+   "fit": null,
+   "kind": "Compost Drop-Off",
+   "format": "In person",
+   "free": true,
+   "alt_url": null,
+   "source": "Lower East Side Ecology Center",
+   "source_key": "lesec",
+   "source_url": "https://www.lesecologycenter.org/",
+   "need": "other",
+   "id": "lesec-2026-12-15-0294"
   },
   {
    "title": "Bodyweight Blast in the Field House",
@@ -7013,7 +6968,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-15-0297"
+   "id": "riverside-2026-12-15-0295"
   },
   {
    "title": "Legacies of Mass Incarceration: Revisiting the Seven Neighborhoods Study",
@@ -7035,7 +6990,7 @@
    "source_key": "fortune",
    "source_url": "https://fortunesociety.org/",
    "need": "other",
-   "id": "fortune-2026-12-15-0298",
+   "id": "fortune-2026-12-15-0296",
    "verified": true
   },
   {
@@ -7056,7 +7011,7 @@
    "source_key": "clemente",
    "source_url": "https://www.theclementecenter.org/",
    "need": "other",
-   "id": "clemente-2026-12-15-0299"
+   "id": "clemente-2026-12-15-0297"
   },
   {
    "title": "Elf on a Shelf 2026",
@@ -7076,7 +7031,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-15-0300"
+   "id": "forestparktrust-2026-12-15-0298"
   },
   {
    "title": "Mobile Pantry 12/15/2026",
@@ -7098,7 +7053,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-15-0301"
+   "id": "foodbank-2026-12-15-0299"
   },
   {
    "title": "NAMI Connection 55+ (Virtual)",
@@ -7120,7 +7075,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-15-0302"
+   "id": "nami-2026-12-15-0300"
   },
   {
    "title": "Wyckoff Cousin Community Calls",
@@ -7142,7 +7097,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2026-12-15-0303"
+   "id": "wyckoff-2026-12-15-0301"
   },
   {
    "title": "Asian American & Pacific Islander (AAPI) (Virtual)",
@@ -7164,7 +7119,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-15-0304"
+   "id": "nami-2026-12-15-0302"
   },
   {
    "title": "Parks, Plazas & Open Space Committee",
@@ -7186,7 +7141,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-15-0305"
+   "id": "manhattancb1-2026-12-15-0303"
   },
   {
    "title": "Spanglish Family & Friends (Virtual)",
@@ -7208,7 +7163,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-15-0306"
+   "id": "nami-2026-12-15-0304"
   },
   {
    "title": "CB6 Committee Meeting- Human Services and Environmental Sustainability",
@@ -7230,7 +7185,7 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-12-15-0307"
+   "id": "brooklyncb6-2026-12-15-0305"
   },
   {
    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
@@ -7253,7 +7208,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-16-0308"
+   "id": "prospect-2026-12-16-0306"
   },
   {
    "title": "Fall Yoga in the Field House",
@@ -7276,7 +7231,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-16-0309"
+   "id": "riverside-2026-12-16-0307"
   },
   {
    "title": "Bird and Nature Walk: Blue Heron Park",
@@ -7298,7 +7253,7 @@
    "source_key": "simuseum",
    "source_url": "https://www.statenislandmuseum.org/",
    "need": "other",
-   "id": "simuseum-2026-12-16-0310",
+   "id": "simuseum-2026-12-16-0308",
    "verified": true
   },
   {
@@ -7322,7 +7277,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-16-0311"
+   "id": "cityparks-2026-12-16-0309"
   },
   {
    "title": "Lawn and Field Care Volunteering",
@@ -7345,7 +7300,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-16-0312"
+   "id": "prospect-2026-12-16-0310"
   },
   {
    "title": "Other Desert Cities: On Broadway",
@@ -7365,7 +7320,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-16-0313"
+   "id": "sijcc-2026-12-16-0311"
   },
   {
    "title": "Physio Ball",
@@ -7385,7 +7340,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-16-0314"
+   "id": "sijcc-2026-12-16-0312"
   },
   {
    "title": "Holiday House Tours",
@@ -7405,7 +7360,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "need": "other",
-   "id": "historic-richmond-town-2026-12-16-0315"
+   "id": "historic-richmond-town-2026-12-16-0313"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -7427,7 +7382,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-16-0316"
+   "id": "sichildrens-2026-12-16-0314"
   },
   {
    "title": "Quality of Life, Health, Housing & Human Services Committee",
@@ -7449,7 +7404,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-16-0317"
+   "id": "manhattancb1-2026-12-16-0315"
   },
   {
    "title": "CB6 Committee Meeting – Transportation, Parks and Public Infrastructure Committee Meeting",
@@ -7471,7 +7426,7 @@
    "source_key": "brooklyncb6",
    "source_url": "https://brooklyncb6.cityofnewyork.us/",
    "need": "civic",
-   "id": "brooklyncb6-2026-12-16-0318"
+   "id": "brooklyncb6-2026-12-16-0316"
   },
   {
    "title": "Executive Committee",
@@ -7493,7 +7448,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-16-0319"
+   "id": "manhattancb1-2026-12-16-0317"
   },
   {
    "title": "Doggin' Down the Holidays",
@@ -7514,7 +7469,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2026-12-16-0320"
+   "id": "essexmarket-2026-12-16-0318"
   },
   {
    "title": "Teen Support Group 14-18 (Virtual)",
@@ -7536,7 +7491,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-16-0321"
+   "id": "nami-2026-12-16-0319"
   },
   {
    "title": "The Jazz Gallery: Tyshawn Sorey",
@@ -7559,7 +7514,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-16-0322"
+   "id": "flatironnomad-2026-12-16-0320"
   },
   {
    "title": "Sexual Health Mobile Medical Unit",
@@ -7582,7 +7537,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-17-0323"
+   "id": "prospect-2026-12-17-0321"
   },
   {
    "title": "Winter Corps",
@@ -7605,7 +7560,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-17-0324"
+   "id": "prospect-2026-12-17-0322"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -7627,7 +7582,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2026-12-17-0325",
+   "id": "chasi-2026-12-17-0323",
    "verified": true
   },
   {
@@ -7650,7 +7605,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-17-0326"
+   "id": "foodbank-2026-12-17-0324"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -7672,7 +7627,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-17-0327"
+   "id": "sichildrens-2026-12-17-0325"
   },
   {
    "title": "Teen Support Group 14-18 (Virtual)",
@@ -7694,7 +7649,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-17-0328"
+   "id": "nami-2026-12-17-0326"
   },
   {
    "title": "December 2026 CB 1’s Monthly Board Meeting",
@@ -7716,7 +7671,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2026-12-17-0329"
+   "id": "manhattancb1-2026-12-17-0327"
   },
   {
    "title": "Financial Empowerment Session 5 – Spanish",
@@ -7738,7 +7693,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-17-0330"
+   "id": "foodbank-2026-12-17-0328"
   },
   {
    "title": "LGBTQ+ (Virtual)",
@@ -7760,7 +7715,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-17-0331"
+   "id": "nami-2026-12-17-0329"
   },
   {
    "title": "Living With Bipolar II (Virtual)",
@@ -7782,7 +7737,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-17-0332"
+   "id": "nami-2026-12-17-0330"
   },
   {
    "title": "Transportation Committee Meeting",
@@ -7804,7 +7759,7 @@
    "source_key": "cb14brooklyn",
    "source_url": "https://cb14brooklyn.com/",
    "need": "civic",
-   "id": "cb14brooklyn-2026-12-17-0333",
+   "id": "cb14brooklyn-2026-12-17-0331",
    "verified": true
   },
   {
@@ -7827,7 +7782,7 @@
    "source_key": "queenscb3",
    "source_url": "https://queenscb3.cityofnewyork.us/",
    "need": "civic",
-   "id": "queenscb3-2026-12-17-0334",
+   "id": "queenscb3-2026-12-17-0332",
    "verified": true
   },
   {
@@ -7851,7 +7806,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-18-0335",
+   "id": "flatironnomad-2026-12-18-0333",
    "verified": true
   },
   {
@@ -7872,7 +7827,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-18-0336"
+   "id": "forestparktrust-2026-12-18-0334"
   },
   {
    "title": "12/18 Restoration at Highland Park",
@@ -7892,7 +7847,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2026-12-18-0337"
+   "id": "forestparktrust-2026-12-18-0335"
   },
   {
    "title": "Living Life Up",
@@ -7914,7 +7869,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-18-0338"
+   "id": "chasi-2026-12-18-0336"
   },
   {
    "title": "Parents (Virtual)",
@@ -7936,7 +7891,7 @@
    "source_key": "nami",
    "source_url": "https://naminycmetro.org/",
    "need": "crisis",
-   "id": "nami-2026-12-18-0339"
+   "id": "nami-2026-12-18-0337"
   },
   {
    "title": "Relapse Prevention",
@@ -7958,7 +7913,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-18-0340"
+   "id": "chasi-2026-12-18-0338"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -7980,7 +7935,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-18-0341"
+   "id": "chasi-2026-12-18-0339"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -8002,7 +7957,29 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-18-0342"
+   "id": "sichildrens-2026-12-18-0340"
+  },
+  {
+   "title": "Wellness Chats (Virtual)",
+   "start": "2026-12-18T13:00:00",
+   "end": "2026-12-18T14:00:00",
+   "all_day": false,
+   "venue": "Zoom + Phone",
+   "borough": "",
+   "address": "Zoom + Phone",
+   "description": "A place for anyone who needs to connect. Every Friday, 1 to 2pm ET. Share how you’re handling life these days – your wellness, your mood…the good, the not-so-good, and the in-between. People with mental illness, their family members, and anyone else who wants…",
+   "url": "https://naminycmetro.org/calendar/nami-nyc-wellness-chats-2-2/2026-12-18/",
+   "image": "https://naminycmetro.org/wp-content/uploads/2022/01/nami-logo-placeholder-blue.png",
+   "fit": null,
+   "kind": "Adult with Mental Illness Family or Friend I am living with…",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "NAMI-NYC",
+   "source_key": "nami",
+   "source_url": "https://naminycmetro.org/",
+   "need": "crisis",
+   "id": "nami-2026-12-18-0341"
   },
   {
    "title": "Dickens’ \"A Christmas Carol\" with Jonathan Kruk*",
@@ -8022,7 +7999,7 @@
    "source_key": "historic-richmond-town",
    "source_url": "https://www.historicrichmondtown.org/",
    "need": "other",
-   "id": "historic-richmond-town-2026-12-18-0343"
+   "id": "historic-richmond-town-2026-12-18-0342"
   },
   {
    "title": "Greenmarket at Grand Army Plaza",
@@ -8045,7 +8022,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-19-0344"
+   "id": "prospect-2026-12-19-0343"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -8068,7 +8045,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-19-0345"
+   "id": "cityparks-2026-12-19-0344"
   },
   {
    "title": "It’s My Park at Ewen Park",
@@ -8091,7 +8068,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-19-0346"
+   "id": "cityparks-2026-12-19-0345"
   },
   {
    "title": "Introduction to Birdwatching Outings",
@@ -8114,7 +8091,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-19-0347"
+   "id": "prospect-2026-12-19-0346"
   },
   {
    "title": "It’s My Park at Tompkins Square Park",
@@ -8137,7 +8114,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-19-0348"
+   "id": "cityparks-2026-12-19-0347"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -8159,7 +8136,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-19-0349"
+   "id": "randalls-2026-12-19-0348"
   },
   {
    "title": "Mobile Pantry 12/19/2026",
@@ -8181,7 +8158,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-19-0350"
+   "id": "foodbank-2026-12-19-0349"
   },
   {
    "title": "Mobile Pantry 12/19/2026",
@@ -8203,7 +8180,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-19-0351"
+   "id": "foodbank-2026-12-19-0350"
   },
   {
    "title": "Public Tour of With a Single Step: Stories in the Making of America",
@@ -8225,7 +8202,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-19-0352"
+   "id": "moca-2026-12-19-0351"
   },
   {
    "title": "Weekend Walk-In! Workshop: Glittering Giftwrap",
@@ -8247,7 +8224,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-19-0353"
+   "id": "sichildrens-2026-12-19-0352"
   },
   {
    "title": "Skate with Santa at Lakeside",
@@ -8270,7 +8247,7 @@
    "source_key": "prospect",
    "source_url": "https://www.prospectpark.org/",
    "need": "other",
-   "id": "prospect-2026-12-19-0354"
+   "id": "prospect-2026-12-19-0353"
   },
   {
    "title": "MOCACREATE: Landscape in Miniature with Teaching Artist Yu Rong",
@@ -8292,7 +8269,7 @@
    "source_key": "moca",
    "source_url": "https://www.mocanyc.org/",
    "need": "other",
-   "id": "moca-2026-12-19-0355"
+   "id": "moca-2026-12-19-0354"
   },
   {
    "title": "Zumba Kids",
@@ -8314,7 +8291,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-19-0356"
+   "id": "sichildrens-2026-12-19-0355"
   },
   {
    "title": "Saturday Sports Night",
@@ -8334,7 +8311,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2026-12-19-0357"
+   "id": "sijcc-2026-12-19-0356"
   },
   {
    "title": "127th Annual Audubon Christmas Bird Count",
@@ -8356,7 +8333,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2026-12-20-0358"
+   "id": "randalls-2026-12-20-0357"
   },
   {
    "title": "It’s My Park at Cottages Hill New Brighton Park",
@@ -8379,7 +8356,30 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-20-0359"
+   "id": "cityparks-2026-12-20-0358"
+  },
+  {
+   "title": "Sunday Greenmarket at Bartel-Pritchard Square",
+   "start": "2026-12-20T09:00:00",
+   "end": "2026-12-20T14:00:00",
+   "all_day": false,
+   "venue": "",
+   "borough": "",
+   "address": "",
+   "description": "Nestled inside Prospect Park’s tree-shaded southwest corner, this much-loved market is where South Slope and Windsor Terrace residents stock up on locally grown staples. The offerings range from a selection of vegetables, fruits, baked goods, plants and…",
+   "url": "https://www.prospectpark.org/event/sunday-greenmarket-at-bartel-pritchard-square-4/2026-12-20/",
+   "image": "https://www.prospectpark.org/wp-content/uploads/filer_public/bc/e9/bce94562-9695-40f8-9cf3-c7124c2d64b4/greenmarket_c_martin_seck-scaled.jpg",
+   "fit": null,
+   "kind": "Food Wellness",
+   "format": "In person",
+   "free": true,
+   "alt_url": null,
+   "listed": true,
+   "source": "Prospect Park Alliance",
+   "source_key": "prospect",
+   "source_url": "https://www.prospectpark.org/",
+   "need": "other",
+   "id": "prospect-2026-12-20-0359"
   },
   {
    "title": "It’s My Park at McKinley Park",
@@ -8559,6 +8559,72 @@
    "id": "riverside-2026-12-21-0367"
   },
   {
+   "title": "Living with Anxiety (Virtual)",
+   "start": "2026-12-21T18:00:00",
+   "end": "2026-12-21T19:30:00",
+   "all_day": false,
+   "venue": "Zoom + Phone",
+   "borough": "",
+   "address": "Zoom + Phone",
+   "description": "For people who are living with anxiety. Develop coping skills, share common experiences, gain self-advocacy skills, and find community. 1st and 3rd Monday of the month, 6 to 7:30pm ET. Click here to join via Zoom . To join by phone, dial 646-558-8656, Meeting…",
+   "url": "https://naminycmetro.org/calendar/living-with-anxiety-virtual-2/2026-12-21/",
+   "image": "https://naminycmetro.org/wp-content/uploads/2022/01/nami-logo-placeholder-blue.png",
+   "fit": null,
+   "kind": "Support Group",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "NAMI-NYC",
+   "source_key": "nami",
+   "source_url": "https://naminycmetro.org/",
+   "need": "crisis",
+   "id": "nami-2026-12-21-0368"
+  },
+  {
+   "title": "Black Minds Matter Family & Friends (Virtual)",
+   "start": "2026-12-21T18:30:00",
+   "end": "2026-12-21T20:00:00",
+   "all_day": false,
+   "venue": "Zoom + Phone",
+   "borough": "",
+   "address": "Zoom + Phone",
+   "description": "For adults who identify as Black and have a loved one with a mental illness or symptoms, or any mental health challenge. 1st & 3rd Monday, 6:30 pm to 8:00pm ET. Closed captioning is available. To join with video, click here . To join by phone, dial…",
+   "url": "https://naminycmetro.org/calendar/black-minds-matter-family-friends-3-2-2-2/2026-12-21/",
+   "image": "https://naminycmetro.org/wp-content/uploads/2022/01/nami-logo-placeholder-blue.png",
+   "fit": null,
+   "kind": "Adult with Mental Illness Family or Friend Support Group…",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "NAMI-NYC",
+   "source_key": "nami",
+   "source_url": "https://naminycmetro.org/",
+   "need": "crisis",
+   "id": "nami-2026-12-21-0369"
+  },
+  {
+   "title": "Family & Friends of People with Mood Disorders (Virtual)",
+   "start": "2026-12-21T18:30:00",
+   "end": "2026-12-21T20:00:00",
+   "all_day": false,
+   "venue": "Zoom + Phone",
+   "borough": "",
+   "address": "Zoom + Phone",
+   "description": "For family members and friends of someone with a mood disorder, including: major depressive disorder, bipolar disorder, cyclothymia, and SAD (seasonal affective disorder). 3rd Monday, 6:30-8 PM ET. Get support, share coping strategies and information, and…",
+   "url": "https://naminycmetro.org/calendar/family-and-friends-of-individuals-with-mood-disorders-support-group-2-2-2/2026-12-21/",
+   "image": "https://naminycmetro.org/wp-content/uploads/2022/01/nami-logo-placeholder-blue.png",
+   "fit": null,
+   "kind": "Adult with Mental Illness Family or Friend Support Group…",
+   "format": "Virtual",
+   "free": true,
+   "alt_url": null,
+   "source": "NAMI-NYC",
+   "source_key": "nami",
+   "source_url": "https://naminycmetro.org/",
+   "need": "crisis",
+   "id": "nami-2026-12-21-0370"
+  },
+  {
    "title": "Bodyweight Blast in the Field House",
    "start": "2026-12-22T08:00:00",
    "end": "2026-12-22T09:00:00",
@@ -8579,7 +8645,7 @@
    "source_key": "riverside",
    "source_url": "https://riversideparknyc.org/",
    "need": "other",
-   "id": "riverside-2026-12-22-0368"
+   "id": "riverside-2026-12-22-0371"
   },
   {
    "title": "Mobile Pantry 12/22/2026",
@@ -8601,7 +8667,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-22-0369"
+   "id": "foodbank-2026-12-22-0372"
   },
   {
    "title": "Gather and Sing",
@@ -8624,7 +8690,7 @@
    "source_key": "cobblehill",
    "source_url": "https://cobblehill.nyc/",
    "need": "other",
-   "id": "cobblehill-2026-12-22-0370",
+   "id": "cobblehill-2026-12-22-0373",
    "verified": true
   },
   {
@@ -8647,7 +8713,7 @@
    "source_key": "cb14brooklyn",
    "source_url": "https://cb14brooklyn.com/",
    "need": "civic",
-   "id": "cb14brooklyn-2026-12-22-0371"
+   "id": "cb14brooklyn-2026-12-22-0374"
   },
   {
    "title": "It’s My Park at Seth Low Playground/ Bealin Square",
@@ -8670,7 +8736,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2026-12-23-0372"
+   "id": "cityparks-2026-12-23-0375"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -8692,7 +8758,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-23-0373"
+   "id": "sichildrens-2026-12-23-0376"
   },
   {
    "title": "Mobile Pantry 12/23/2026",
@@ -8714,7 +8780,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2026-12-23-0374"
+   "id": "foodbank-2026-12-23-0377"
   },
   {
    "title": "The Jazz Gallery: Theo Bleckmann & Friends",
@@ -8737,7 +8803,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-23-0375"
+   "id": "flatironnomad-2026-12-23-0378"
   },
   {
    "title": "Christmas in Red | TEN11 Christmas Party with Santa DJ",
@@ -8760,7 +8826,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-24-0376"
+   "id": "flatironnomad-2026-12-24-0379"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -8782,7 +8848,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2026-12-24-0377"
+   "id": "chasi-2026-12-24-0380"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -8804,7 +8870,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-24-0378"
+   "id": "sichildrens-2026-12-24-0381"
   },
   {
    "title": "CLOSED: Christmas",
@@ -8826,7 +8892,7 @@
    "source_key": "betances",
    "source_url": "https://www.betances.org/",
    "need": "doctor",
-   "id": "betances-2026-12-25-0379",
+   "id": "betances-2026-12-25-0382",
    "verified": true
   },
   {
@@ -8849,7 +8915,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-25-0380"
+   "id": "qbg-2026-12-25-0383"
   },
   {
    "title": "Living Life Up",
@@ -8871,7 +8937,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-25-0381"
+   "id": "chasi-2026-12-25-0384"
   },
   {
    "title": "Relapse Prevention",
@@ -8893,7 +8959,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-25-0382"
+   "id": "chasi-2026-12-25-0385"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -8915,7 +8981,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2026-12-25-0383"
+   "id": "chasi-2026-12-25-0386"
   },
   {
    "title": "Weekend Walk-In! Workshop: Glittering Giftwrap",
@@ -8937,7 +9003,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-26-0384"
+   "id": "sichildrens-2026-12-26-0387"
   },
   {
    "title": "Silly Billy",
@@ -8959,7 +9025,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-26-0385"
+   "id": "sichildrens-2026-12-26-0388"
   },
   {
    "title": "Weekend Walk-In! Workshop: Glittering Giftwrap",
@@ -8981,7 +9047,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-27-0386"
+   "id": "sichildrens-2026-12-27-0389"
   },
   {
    "title": "A Very GRACE-ful Winter’s Tale",
@@ -9003,7 +9069,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-27-0387"
+   "id": "sichildrens-2026-12-27-0390"
   },
   {
    "title": "Compost Build Community Volunteer Days",
@@ -9025,7 +9091,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2026-12-28-0388"
+   "id": "qbg-2026-12-28-0391"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -9047,7 +9113,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-28-0389"
+   "id": "sichildrens-2026-12-28-0392"
   },
   {
    "title": "Bilingual Birdies Brings Music and Dance to the Museum: Experience this Fun Filled Latin Adventure",
@@ -9069,7 +9135,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-28-0390"
+   "id": "sichildrens-2026-12-28-0393"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -9091,7 +9157,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-29-0391"
+   "id": "sichildrens-2026-12-29-0394"
   },
   {
    "title": "Binx the Reptile Guy – Dino Scales & Tails",
@@ -9113,7 +9179,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-29-0392"
+   "id": "sichildrens-2026-12-29-0395"
   },
   {
    "title": "Bird and Nature Walk: Great Kills Park",
@@ -9135,7 +9201,7 @@
    "source_key": "simuseum",
    "source_url": "https://www.statenislandmuseum.org/",
    "need": "other",
-   "id": "simuseum-2026-12-30-0393"
+   "id": "simuseum-2026-12-30-0396"
   },
   {
    "title": "Walk-In! Workshop: Glittering Giftwrap",
@@ -9157,7 +9223,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-30-0394"
+   "id": "sichildrens-2026-12-30-0397"
   },
   {
    "title": "Caribbean Vibe",
@@ -9179,7 +9245,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-30-0395"
+   "id": "sichildrens-2026-12-30-0398"
   },
   {
    "title": "A Midnight Affair | New Year’s Eve at ZOI Mediterranean NoMad",
@@ -9202,7 +9268,7 @@
    "source_key": "flatironnomad",
    "source_url": "https://www.flatironnomad.nyc/",
    "need": "other",
-   "id": "flatironnomad-2026-12-31-0396"
+   "id": "flatironnomad-2026-12-31-0399"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -9224,7 +9290,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2026-12-31-0397"
+   "id": "chasi-2026-12-31-0400"
   },
   {
    "title": "New Year’s Eve Dance Party and Countdown",
@@ -9246,7 +9312,7 @@
    "source_key": "sichildrens",
    "source_url": "https://sichildrensmuseum.org/",
    "need": "family",
-   "id": "sichildrens-2026-12-31-0398"
+   "id": "sichildrens-2026-12-31-0401"
   },
   {
    "title": "CETest",
@@ -9268,8 +9334,30 @@
    "source_key": "cidny",
    "source_url": "https://www.cidny.org/",
    "need": "disability",
-   "id": "cidny-2026-12-31-0399",
+   "id": "cidny-2026-12-31-0402",
    "verified": true
+  },
+  {
+   "title": "Walk-In! Workshop: Glittering Giftwrap",
+   "start": "2026-12-31T12:00:00",
+   "end": "2026-12-31T14:30:00",
+   "all_day": false,
+   "venue": "Staten Island Children’s Museum",
+   "borough": "Staten Island",
+   "address": "1000 Richmond Terrace, Building M",
+   "description": "[vc_row][vc_column width=”2/3″][vc_column_text]In this hands-on art activity, young artists will use a variety of silver art supplies, including stamps, markers, and stickers, to create their own unique patterns on tan or black paper that they can take home…",
+   "url": "https://sichildrensmuseum.org/event/walk-in-workshop-glittering-giftwrap/2026-12-31/",
+   "image": "https://sichildrensmuseum.org/wp-content/uploads/2026/11/gg-rhombus.png",
+   "fit": null,
+   "kind": "art Art-Making crafts Event for Kids Family Friendly",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Staten Island Children's Museum",
+   "source_key": "sichildrens",
+   "source_url": "https://sichildrensmuseum.org/",
+   "need": "family",
+   "id": "sichildrens-2026-12-31-0403"
   },
   {
    "title": "CLOSED: New Years Holiday",
@@ -9291,7 +9379,7 @@
    "source_key": "betances",
    "source_url": "https://www.betances.org/",
    "need": "doctor",
-   "id": "betances-2027-01-01-0400"
+   "id": "betances-2027-01-01-0404"
   },
   {
    "title": "New Year’s Day – Garden is CLOSED",
@@ -9313,7 +9401,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-01-01-0401"
+   "id": "qbg-2027-01-01-0405"
   },
   {
    "title": "Living Life Up",
@@ -9335,7 +9423,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-01-0402"
+   "id": "chasi-2027-01-01-0406"
   },
   {
    "title": "Relapse Prevention",
@@ -9357,7 +9445,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-01-0403"
+   "id": "chasi-2027-01-01-0407"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -9379,7 +9467,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-01-0404"
+   "id": "chasi-2027-01-01-0408"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -9402,7 +9490,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2027-01-02-0405"
+   "id": "cityparks-2027-01-02-0409"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -9424,7 +9512,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2027-01-02-0406"
+   "id": "randalls-2027-01-02-0410"
   },
   {
    "title": "Here There Are Blueberries: On Broadway",
@@ -9444,7 +9532,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2027-01-06-0407"
+   "id": "sijcc-2027-01-06-0411"
   },
   {
    "title": "Three Kings Day",
@@ -9465,7 +9553,7 @@
    "source_key": "essexmarket",
    "source_url": "https://www.essexmarket.nyc/",
    "need": "other",
-   "id": "essexmarket-2027-01-06-0408"
+   "id": "essexmarket-2027-01-06-0412"
   },
   {
    "title": "Transportation & Street Activity Permits Committee",
@@ -9487,7 +9575,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-06-0409"
+   "id": "manhattancb1-2027-01-06-0413"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -9509,7 +9597,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2027-01-07-0410"
+   "id": "chasi-2027-01-07-0414"
   },
   {
    "title": "World Trade Center & Battery Park City Committee",
@@ -9531,7 +9619,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-07-0411"
+   "id": "manhattancb1-2027-01-07-0415"
   },
   {
    "title": "Writing as Healing January 7",
@@ -9553,7 +9641,7 @@
    "source_key": "samaritans",
    "source_url": "https://samaritansnyc.org/",
    "need": "crisis",
-   "id": "samaritans-2027-01-07-0412",
+   "id": "samaritans-2027-01-07-0416",
    "verified": true
   },
   {
@@ -9576,7 +9664,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-08-0413"
+   "id": "chasi-2027-01-08-0417"
   },
   {
    "title": "Relapse Prevention",
@@ -9598,7 +9686,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-08-0414"
+   "id": "chasi-2027-01-08-0418"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -9620,7 +9708,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-08-0415"
+   "id": "chasi-2027-01-08-0419"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -9643,7 +9731,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2027-01-09-0416"
+   "id": "cityparks-2027-01-09-0420"
   },
   {
    "title": "It’s My Park at Marine Park",
@@ -9666,7 +9754,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2027-01-09-0417"
+   "id": "cityparks-2027-01-09-0421"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -9688,7 +9776,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2027-01-09-0418"
+   "id": "randalls-2027-01-09-0422"
   },
   {
    "title": "Land Use, Zoning & Economic Development Committee",
@@ -9710,7 +9798,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-11-0419"
+   "id": "manhattancb1-2027-01-11-0423"
   },
   {
    "title": "Pom-poms",
@@ -9730,7 +9818,7 @@
    "source_key": "forestparktrust",
    "source_url": "https://www.forestparktrust.org/",
    "need": "other",
-   "id": "forestparktrust-2027-01-12-0420"
+   "id": "forestparktrust-2027-01-12-0424"
   },
   {
    "title": "Trauma and Disability – Part 1",
@@ -9752,7 +9840,7 @@
    "source_key": "cidny",
    "source_url": "https://www.cidny.org/",
    "need": "disability",
-   "id": "cidny-2027-01-13-0421"
+   "id": "cidny-2027-01-13-0425"
   },
   {
    "title": "27/1/13-PWH-1-Heart Healthy Plate",
@@ -9774,7 +9862,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-01-13-0422"
+   "id": "foodbank-2027-01-13-0426"
   },
   {
    "title": "Licensing & Permits Committee",
@@ -9796,7 +9884,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-13-0423"
+   "id": "manhattancb1-2027-01-13-0427"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -9818,7 +9906,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2027-01-14-0424"
+   "id": "chasi-2027-01-14-0428"
   },
   {
    "title": "Financial Empowerment Session 6 – English",
@@ -9840,7 +9928,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-01-14-0425"
+   "id": "foodbank-2027-01-14-0429"
   },
   {
    "title": "Landmarks & Preservation Committee",
@@ -9862,7 +9950,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-14-0426"
+   "id": "manhattancb1-2027-01-14-0430"
   },
   {
    "title": "Living Life Up",
@@ -9884,7 +9972,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-15-0427"
+   "id": "chasi-2027-01-15-0431"
   },
   {
    "title": "Relapse Prevention",
@@ -9906,7 +9994,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-15-0428"
+   "id": "chasi-2027-01-15-0432"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -9928,7 +10016,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-15-0429"
+   "id": "chasi-2027-01-15-0433"
   },
   {
    "title": "Full Lifeguarding Class & CPR",
@@ -9948,7 +10036,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2027-01-16-0430"
+   "id": "sijcc-2027-01-16-0434"
   },
   {
    "title": "It’s My Park at Westerleigh Park",
@@ -9971,7 +10059,7 @@
    "source_key": "cityparks",
    "source_url": "https://cityparksfoundation.org/",
    "need": "other",
-   "id": "cityparks-2027-01-16-0431"
+   "id": "cityparks-2027-01-16-0435"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -9993,7 +10081,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2027-01-16-0432"
+   "id": "randalls-2027-01-16-0436"
   },
   {
    "title": "Compost Beautification Community Volunteer Days",
@@ -10015,7 +10103,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-01-17-0433"
+   "id": "qbg-2027-01-17-0437"
   },
   {
    "title": "Martin Luther King Jr. Day – Garden is OPEN",
@@ -10037,7 +10125,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-01-18-0434"
+   "id": "qbg-2027-01-18-0438"
   },
   {
    "title": "Environmental Protection & Climate Resiliency Committee",
@@ -10059,7 +10147,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-18-0435"
+   "id": "manhattancb1-2027-01-18-0439"
   },
   {
    "title": "Wyckoff Cousin Community Calls",
@@ -10081,7 +10169,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2027-01-19-0436"
+   "id": "wyckoff-2027-01-19-0440"
   },
   {
    "title": "Decades Music Bingo",
@@ -10101,7 +10189,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2027-01-19-0437"
+   "id": "sijcc-2027-01-19-0441"
   },
   {
    "title": "Parks, Plazas & Open Space Committee",
@@ -10123,7 +10211,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-19-0438"
+   "id": "manhattancb1-2027-01-19-0442"
   },
   {
    "title": "Trauma and Disability – Part 2",
@@ -10145,7 +10233,7 @@
    "source_key": "cidny",
    "source_url": "https://www.cidny.org/",
    "need": "disability",
-   "id": "cidny-2027-01-20-0439"
+   "id": "cidny-2027-01-20-0443"
   },
   {
    "title": "Quarterly Board Meeting Jan 2027",
@@ -10168,7 +10256,7 @@
    "source_key": "parkslope5th",
    "source_url": "https://www.parkslopefifthavenuebid.com/",
    "need": "other",
-   "id": "parkslope5th-2027-01-20-0440"
+   "id": "parkslope5th-2027-01-20-0444"
   },
   {
    "title": "Quality of Life, Health, Housing & Human Services Committee",
@@ -10190,7 +10278,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-20-0441"
+   "id": "manhattancb1-2027-01-20-0445"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -10212,7 +10300,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2027-01-21-0442"
+   "id": "chasi-2027-01-21-0446"
   },
   {
    "title": "Executive Committee",
@@ -10234,7 +10322,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-21-0443"
+   "id": "manhattancb1-2027-01-21-0447"
   },
   {
    "title": "Financial Empowerment Session 6 – Spanish",
@@ -10256,7 +10344,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-01-21-0444"
+   "id": "foodbank-2027-01-21-0448"
   },
   {
    "title": "January 2027 Monthly Meeting",
@@ -10278,8 +10366,7 @@
    "source_key": "queenscb3",
    "source_url": "https://queenscb3.cityofnewyork.us/",
    "need": "civic",
-   "id": "queenscb3-2027-01-21-0445",
-   "verified": true
+   "id": "queenscb3-2027-01-21-0449"
   },
   {
    "title": "Living Life Up",
@@ -10301,7 +10388,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-22-0446"
+   "id": "chasi-2027-01-22-0450"
   },
   {
    "title": "Relapse Prevention",
@@ -10323,7 +10410,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-22-0447"
+   "id": "chasi-2027-01-22-0451"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -10345,7 +10432,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-22-0448"
+   "id": "chasi-2027-01-22-0452"
   },
   {
    "title": "Full Lifeguarding Class & CPR",
@@ -10365,7 +10452,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2027-01-23-0449"
+   "id": "sijcc-2027-01-23-0453"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -10387,7 +10474,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2027-01-23-0450"
+   "id": "randalls-2027-01-23-0454"
   },
   {
    "title": "Farm Cooking Workshop: Preserving Elderberries",
@@ -10409,7 +10496,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-01-24-0451"
+   "id": "qbg-2027-01-24-0455"
   },
   {
    "title": "January 2027 CB 1’s Monthly Board Meeting",
@@ -10431,7 +10518,7 @@
    "source_key": "manhattancb1",
    "source_url": "https://manhattancb1.cityofnewyork.us/",
    "need": "civic",
-   "id": "manhattancb1-2027-01-26-0452"
+   "id": "manhattancb1-2027-01-26-0456"
   },
   {
    "title": "27/1/27-PWH-2-Cut the Salt Not the Flavor",
@@ -10453,7 +10540,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-01-27-0453"
+   "id": "foodbank-2027-01-27-0457"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -10475,7 +10562,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2027-01-28-0454"
+   "id": "chasi-2027-01-28-0458"
   },
   {
    "title": "Living Life Up",
@@ -10497,7 +10584,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-29-0455"
+   "id": "chasi-2027-01-29-0459"
   },
   {
    "title": "Relapse Prevention",
@@ -10519,7 +10606,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-29-0456"
+   "id": "chasi-2027-01-29-0460"
   },
   {
    "title": "Creative Writing & Crafting Corner",
@@ -10541,7 +10628,7 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "other",
-   "id": "chasi-2027-01-29-0457"
+   "id": "chasi-2027-01-29-0461"
   },
   {
    "title": "Winter Composting with Big Reuse",
@@ -10563,7 +10650,7 @@
    "source_key": "randalls",
    "source_url": "https://randallsisland.org/",
    "need": "other",
-   "id": "randalls-2027-01-30-0458"
+   "id": "randalls-2027-01-30-0462"
   },
   {
    "title": "Winter Birding at Floyd Bennett Field with JBRPC and NYC Bird Alliance",
@@ -10583,7 +10670,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2027-01-31-0459"
+   "id": "jbrpc-2027-01-31-0463"
   },
   {
    "title": "Workforce Group Career Counseling",
@@ -10605,7 +10692,73 @@
    "source_key": "chasi",
    "source_url": "https://chasiny.org/",
    "need": "work",
-   "id": "chasi-2027-02-04-0460"
+   "id": "chasi-2027-02-04-0464"
+  },
+  {
+   "title": "Living Life Up",
+   "start": "2027-02-05T10:00:00",
+   "end": "2027-02-05T11:00:00",
+   "all_day": false,
+   "venue": "Next Step Resource & Recovery Center",
+   "borough": "Staten Island",
+   "address": "56 Bay Street, 1st Floor",
+   "description": "",
+   "url": "https://chasiny.org/event/living-life-up/2027-02-05/",
+   "image": null,
+   "fit": null,
+   "kind": "Support Groups",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Community Health Action of Staten Island",
+   "source_key": "chasi",
+   "source_url": "https://chasiny.org/",
+   "need": "other",
+   "id": "chasi-2027-02-05-0465"
+  },
+  {
+   "title": "Relapse Prevention",
+   "start": "2027-02-05T11:15:00",
+   "end": "2027-02-05T12:15:00",
+   "all_day": false,
+   "venue": "Next Step Resource & Recovery Center",
+   "borough": "Staten Island",
+   "address": "56 Bay Street, 1st Floor",
+   "description": "",
+   "url": "https://chasiny.org/event/relapse-prevention/2027-02-05/",
+   "image": null,
+   "fit": null,
+   "kind": "Support Groups",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Community Health Action of Staten Island",
+   "source_key": "chasi",
+   "source_url": "https://chasiny.org/",
+   "need": "other",
+   "id": "chasi-2027-02-05-0466"
+  },
+  {
+   "title": "Creative Writing & Crafting Corner",
+   "start": "2027-02-05T13:00:00",
+   "end": "2027-02-05T14:00:00",
+   "all_day": false,
+   "venue": "Next Step Resource & Recovery Center",
+   "borough": "Staten Island",
+   "address": "56 Bay Street, 1st Floor",
+   "description": "",
+   "url": "https://chasiny.org/event/creative-writing-crafting-corner/2027-02-05/",
+   "image": null,
+   "fit": null,
+   "kind": "Support Groups",
+   "format": "In person",
+   "free": false,
+   "alt_url": null,
+   "source": "Community Health Action of Staten Island",
+   "source_key": "chasi",
+   "source_url": "https://chasiny.org/",
+   "need": "other",
+   "id": "chasi-2027-02-05-0467"
   },
   {
    "title": "27/2/10-PWH-3-Mindful Meal Makeover",
@@ -10627,7 +10780,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-02-10-0461"
+   "id": "foodbank-2027-02-10-0468"
   },
   {
    "title": "Financial Empowerment Session 7 – English",
@@ -10649,7 +10802,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-02-11-0462"
+   "id": "foodbank-2027-02-11-0469"
   },
   {
    "title": "Presidents’ Day – Garden is OPEN",
@@ -10671,7 +10824,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-02-15-0463"
+   "id": "qbg-2027-02-15-0470"
   },
   {
    "title": "Wyckoff Cousin Community Calls",
@@ -10693,7 +10846,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2027-02-16-0464"
+   "id": "wyckoff-2027-02-16-0471"
   },
   {
    "title": "Financial Empowerment Session 7 – Spanish",
@@ -10715,7 +10868,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-02-18-0465"
+   "id": "foodbank-2027-02-18-0472"
   },
   {
    "title": "February 2027 Monthly Meeting",
@@ -10737,8 +10890,7 @@
    "source_key": "queenscb3",
    "source_url": "https://queenscb3.cityofnewyork.us/",
    "need": "civic",
-   "id": "queenscb3-2027-02-18-0466",
-   "verified": true
+   "id": "queenscb3-2027-02-18-0473"
   },
   {
    "title": "Compost Beautification Community Volunteer Days",
@@ -10760,7 +10912,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-02-21-0467"
+   "id": "qbg-2027-02-21-0474"
   },
   {
    "title": "27/2/24-PWH-4-Heart Smart Living",
@@ -10782,7 +10934,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-02-24-0468"
+   "id": "foodbank-2027-02-24-0475"
   },
   {
    "title": "Winter Birding at Floyd Bennett Field with JBRPC and NYC Bird Alliance",
@@ -10802,7 +10954,7 @@
    "source_key": "jbrpc",
    "source_url": "https://www.jbrpc.org/",
    "need": "other",
-   "id": "jbrpc-2027-02-28-0469"
+   "id": "jbrpc-2027-02-28-0476"
   },
   {
    "title": "The Saltwater Frontier: The Meeting of Maritime Cultures in the Colonial Northeast",
@@ -10822,7 +10974,7 @@
    "source_key": "noblemaritime",
    "source_url": "https://www.noblemaritime.org/",
    "need": "other",
-   "id": "noblemaritime-2027-03-07-0470"
+   "id": "noblemaritime-2027-03-07-0477"
   },
   {
    "title": "Financial Empowerment Session 8 – English",
@@ -10844,7 +10996,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-03-11-0471"
+   "id": "foodbank-2027-03-11-0478"
   },
   {
    "title": "Wyckoff Cousin Community Calls",
@@ -10866,7 +11018,7 @@
    "source_key": "wyckoff",
    "source_url": "https://wyckoffmuseum.org/",
    "need": "other",
-   "id": "wyckoff-2027-03-16-0472"
+   "id": "wyckoff-2027-03-16-0479"
   },
   {
    "title": "Dolly: A True Original Musical",
@@ -10886,7 +11038,7 @@
    "source_key": "sijcc",
    "source_url": "https://www.sijcc.org/",
    "need": "family",
-   "id": "sijcc-2027-03-17-0473"
+   "id": "sijcc-2027-03-17-0480"
   },
   {
    "title": "Financial Empowerment Session 8 – Spanish",
@@ -10908,7 +11060,7 @@
    "source_key": "foodbank",
    "source_url": "https://www.foodbanknyc.org/",
    "need": "food",
-   "id": "foodbank-2027-03-18-0474"
+   "id": "foodbank-2027-03-18-0481"
   },
   {
    "title": "March 2027 Monthly Meeting",
@@ -10930,7 +11082,7 @@
    "source_key": "queenscb3",
    "source_url": "https://queenscb3.cityofnewyork.us/",
    "need": "civic",
-   "id": "queenscb3-2027-03-18-0475"
+   "id": "queenscb3-2027-03-18-0482"
   },
   {
    "title": "Compost Beautification Community Volunteer Days",
@@ -10952,7 +11104,7 @@
    "source_key": "qbg",
    "source_url": "https://queensbotanical.org/",
    "need": "other",
-   "id": "qbg-2027-03-21-0476"
+   "id": "qbg-2027-03-21-0483"
   }
  ]
 }
